@@ -29,9 +29,12 @@ export default function TataSolarPage() {
   const productSchema = generateProductSchema({
     name: "Tata Power Solar PV Modules & Inverters",
     description:
-      "Industry-leading Mono PERC solar modules and string inverters with 25-year performance warranty and authorized installation by Krishnanuja Renewables.",
+      "Industry-leading Mono PERC solar modules (560 Wp) and string inverters (2.24 kWp–10.08 kWp) with 25-year performance warranty and authorized installation by Krishnanuja Renewables.",
     brand: "Tata Power Solar",
     image: "/Tata Power Solar.webp",
+    url: "/products/tata-solar",
+    lowPrice: 130000,
+    highPrice: 510000,
     category: "Solar PV Modules",
   });
 

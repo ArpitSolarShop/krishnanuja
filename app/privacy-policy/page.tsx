@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import MarketingLayout from "@/components/layout/MarketingLayout";
 import { createMetadata } from "@/lib/seo/metadata";
 import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
+import { siteConfig } from "@/lib/seo/config";
 
 export const metadata: Metadata = createMetadata({
   title: "Privacy Policy | Krishnanuja Renewables",
@@ -12,7 +13,7 @@ export const metadata: Metadata = createMetadata({
 });
 
 export default function PrivacyPolicyPage() {
-  const currentDate = new Date().toLocaleDateString("en-US", {
+  const formattedDate = new Date(siteConfig.legalLastUpdated).toLocaleDateString("en-IN", {
     month: "long",
     day: "numeric",
     year: "numeric",
@@ -26,10 +27,12 @@ export default function PrivacyPolicyPage() {
           { name: "Privacy Policy", url: "/privacy-policy" },
         ]}
       />
-      <div className="min-h-screen bg-background pt-32 pb-24">
+      <main className="min-h-screen bg-background pt-32 pb-24">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">Privacy Policy</h1>
-          <p className="text-muted-foreground mb-12">Last Updated: {currentDate}</p>
+          <p className="text-muted-foreground mb-12">
+            Last Updated: <time dateTime={siteConfig.legalLastUpdated}>{formattedDate}</time>
+          </p>
 
           <div className="prose prose-lg dark:prose-invert max-w-none text-foreground/90 space-y-8">
             <section>
@@ -52,7 +55,7 @@ export default function PrivacyPolicyPage() {
             </section>
           </div>
         </div>
-      </div>
+      </main>
     </MarketingLayout>
   );
 }

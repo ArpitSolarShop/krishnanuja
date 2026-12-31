@@ -7,6 +7,7 @@ import {
   MapPin, Phone, Mail, ArrowUp
 } from "lucide-react";
 import { footerNavigation } from "@/lib/site-navigation";
+import { siteConfig } from "@/lib/seo/config";
 
 export default function Footer() {
   return (
@@ -33,7 +34,7 @@ export default function Footer() {
             </div>
 
             {/* Contact Info */}
-            <div className="space-y-4">
+            <address className="not-italic space-y-4">
               <div className="flex items-start gap-3 text-sm text-muted-foreground font-medium">
                 <MapPin className="w-4 h-4 text-primary mt-0.5 shrink-0" />
                 <div className="flex flex-col gap-1">
@@ -43,28 +44,28 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-3 text-sm text-muted-foreground font-medium">
                 <Phone className="w-4 h-4 text-primary shrink-0" />
-                <a href="tel:+919044555572" className="hover:text-primary transition-colors">
-                  +91 9044555572 (WhatsApp & Call)
+                <a href={`tel:${siteConfig.phone}`} className="hover:text-primary transition-colors">
+                  {siteConfig.phoneDisplay} (WhatsApp &amp; Call)
                 </a>
               </div>
               <div className="flex items-center gap-3 text-sm text-muted-foreground font-medium">
                 <Mail className="w-4 h-4 text-primary shrink-0" />
-                <a href="mailto:info@krishnanuja.com" className="hover:text-primary transition-colors">
-                  info@krishnanuja.com
+                <a href={`mailto:${siteConfig.email}`} className="hover:text-primary transition-colors">
+                  {siteConfig.email}
                 </a>
               </div>
               <div className="pt-2">
                 <a
-                  href="https://local.google.com/place?placeid=ChIJS1upMo4tjjkRsv-DF1vx_Fo&utm_medium=noren&utm_source=gbp&utm_campaign=2026"
+                  href={siteConfig.googleBusinessProfileUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-xs font-semibold text-primary hover:underline bg-primary/10 px-3 py-1.5 rounded-full"
                 >
                   <span>📍 Verified Google Business Profile</span>
-                  <span className="text-[10px] text-muted-foreground">(4.9 ★★★★★)</span>
+                  <span className="text-[10px] text-muted-foreground">({siteConfig.googleRating.ratingValue} ★★★★★)</span>
                 </a>
               </div>
-            </div>
+            </address>
 
           </div>
 
@@ -100,6 +101,7 @@ export default function Footer() {
           <div className="flex items-center gap-6 text-sm text-muted-foreground font-medium">
             <Link href="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>
             <Link href="/terms-and-conditions" className="hover:text-primary transition-colors">Terms of Service</Link>
+            <Link href="/llms.txt" className="hover:text-primary transition-colors">llms.txt</Link>
             <Link href="/sitemap.xml" className="hover:text-primary transition-colors">Sitemap</Link>
           </div>
         </div>

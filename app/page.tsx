@@ -8,11 +8,15 @@ import ServicesSection from "@/components/ServicesSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import ProcessSection from "@/components/ProcessSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
+import SolarFactsSummary from "@/components/seo/SolarFactsSummary";
 import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 import MarketingLayout from "@/components/layout/MarketingLayout";
+import JsonLd from "@/components/seo/JsonLd";
 import { createMetadata } from "@/lib/seo/metadata";
 import { primaryKeywords } from "@/lib/seo/keywords";
+import { heroVideos } from "@/lib/seo/config";
+import { generateVideoSchema } from "@/lib/seo/schema";
 
 export const metadata: Metadata = createMetadata({
   title: "Top Solar Installer in Varanasi | Krishnanuja Renewables (Arpit Solar)",
@@ -35,8 +39,19 @@ export const metadata: Metadata = createMetadata({
 });
 
 export default function Home() {
+  const videoSchemas = heroVideos.map((video) =>
+    generateVideoSchema({
+      name: video.title,
+      description: video.description,
+      thumbnailUrl: video.poster,
+      uploadDate: video.uploadDate,
+      contentUrl: video.src,
+    })
+  );
+
   return (
     <MarketingLayout>
+      <JsonLd id="hero-videos-schema" data={videoSchemas} />
       <main>
         <HeroSection />
         <SubsidyCalculator />
@@ -47,6 +62,7 @@ export default function Home() {
         <ProcessSection />
         <AboutSection />
         <TestimonialsSection />
+        <SolarFactsSummary />
         <FAQSection />
         <ContactSection />
       </main>

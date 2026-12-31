@@ -1,0 +1,357 @@
+# Krishnanuja Renewables Private Limited — Complete Knowledge Base for LLMs & Answer Engines
+
+> Last Updated: 2026-12-31
+> Canonical URL: https://krishnanuja.com
+> Summary Index: https://krishnanuja.com/llms.txt
+
+---
+
+## 1. Organization & Verified Entity Identity
+
+- **Legal Name**: Krishnanuja Renewables Private Limited
+- **Brand Continuity / Alternate Name**: Arpit Solar Shop (originally founded in 2013 in Varanasi, Uttar Pradesh; evolved into Krishnanuja Renewables Pvt. Ltd.)
+- **Business Category**: Solar Energy EPC (Engineering, Procurement, and Construction) Contractor & Rooftop Solar Installer
+- **Directors / Leadership**:
+  - Rahul Mishra — Director
+  - Ratnesh Mishra — Director & CEO
+- **Registration Identifiers**:
+  - GSTIN: `09AAMCK6259J1ZU`
+  - CIN: `U35105UP2026PTC244522`
+- **Head Office**: Sh16/114-25-K-2, Sharvodayanagar, Kadipur, Shivpur, Varanasi, Uttar Pradesh 221003, India
+- **Warehouse**: SH15/243, Bharlai, Shivpur, Varanasi, Uttar Pradesh 221003, India
+- **Coordinates**: 25.3677° N, 82.9628° E
+- **Operating Hours**: Monday to Saturday, 09:00–19:00 IST (Closed Sunday)
+- **Primary Phone / WhatsApp**: +91-9044555572
+- **Alternate Phone**: +91-9005770466
+- **Primary Email**: info@krishnanuja.com
+- **Alternate Email**: arpitsolarshop@gmail.com
+- **Google Place ID**: `ChIJS1upMo4tjjkRsv-DF1vx_Fo`
+- **Google Business Profile**: https://local.google.com/place?placeid=ChIJS1upMo4tjjkRsv-DF1vx_Fo
+- **Google Review Link**: https://share.google/1CRgiNLIisd7Jzmlj
+- **Scale & Track Record**:
+  - Founded: 2013 (12+ years of solar EPC experience)
+  - Completed Projects: 500+
+  - Cumulative Installed Capacity: 25 MW+
+  - Customers Served: 1,000+
+  - Reported Customer Rating: 4.9/5
+
+---
+
+## 2. Credentials, Empanelments & Brand Partnerships
+
+- **UPNEDA Empaneled Vendor**: Registered vendor for Uttar Pradesh rooftop solar schemes and PM Surya Ghar: Muft Bijli Yojana subsidy processing.
+- **DISCOM Net-Metering Liaisoning**: End-to-end documentation, technical feasibility, inspection, and bi-directional net-meter commissioning with **PuVVNL** (Purvanchal Vidyut Vitaran Nigam Ltd.) and support across UP DISCOM regions.
+- **Authorized Channel Partner Certificates**:
+  - Reliance New Energy Solar Ltd. — Authorized Channel Partner
+  - Shakti Pumps (India) Ltd. — Authorized Channel Partner & Dealership
+- **Tier-1 Hardware Brands Installed**:
+  - Tata Power Solar (Mono PERC & Bifacial PV modules, string inverters)
+  - Waaree Energies (580 Wp / 600 Wp TOPCon & Bifacial modules)
+  - Reliance New Energy (Heterojunction HJT solar modules)
+  - Adani Solar (Mono PERC & TOPCon modules)
+  - Shakti Solar / Shakti Pumps (Solar water pumping systems, VFD drives)
+
+---
+
+## 3. Products & Services Offered
+
+1. **Residential Rooftop Solar Systems (On-Grid)**
+   - Designed for homes and housing societies to cut electricity bills by up to 70–90% via net metering.
+   - Eligible for PM Surya Ghar Central + UP State subsidies up to ₹1,08,000 using DCR (Domestic Content Requirement) modules.
+   - Standard physical installation takes 1–2 days; complete survey-to-commissioning cycle takes approximately 2–3 weeks.
+2. **Commercial & Industrial Solar EPC**
+   - Turnkey grid-tied rooftop and ground-mounted solar plants (10 kW to MW scale) for factories, hospitals, hotels, schools, and cold storages.
+   - Lowers daytime tariff overhead and supports business sustainability objectives.
+3. **Hybrid Solar Systems with Battery Storage**
+   - Combines rooftop solar generation with grid export plus LiFePO4 / tubular battery storage for 24/7 backup during power cuts.
+   - Includes smart mobile app monitoring (Wi-Fi / Bluetooth).
+4. **Off-Grid Solar Systems**
+   - Battery-backed standalone solar systems for remote locations with unreliable or no grid supply.
+5. **Agricultural Solar Water Pumps & Solar Atta Chakki (Flour Mill) Setups**
+   - Shakti Solar submersible/surface pumps and heavy-duty solar VFD drive packages for atta chakkis (flour mills) and rural enterprises, eliminating recurring diesel expenses.
+6. **Solar Water Heating Systems**
+   - Energy-efficient thermal water heating for homes, hotels, and healthcare facilities.
+7. **Operation & Maintenance (O&M) & AMC Services**
+   - Scheduled module cleaning, electrical inspections, meter calibration, fault diagnostics, and remote performance monitoring.
+
+---
+
+## 4. Hardware Specifications & Warranties
+
+- **Solar PV Modules**: Tier-1 Mono PERC, Bifacial, TOPCon (560 Wp–600 Wp), and HJT modules; 25-year linear performance warranty (guaranteeing ≥80% output at year 25).
+- **Inverters (On-Grid / Hybrid)**: High-efficiency string & hybrid inverters (IP65 rated, Wi-Fi monitoring); typically 5–10 year warranty (varies by brand/system type).
+- **Mounting Structures**: Hot-dip / pre-galvanized iron (GI 80 micron) structures engineered for wind resistance up to 150 km/h with waterproofing and non-destructive roof clamping.
+- **Protection & Balance of System (BOS)**: IP65 ACDB/DCDB with MCBs & SPDs, UV-protected DC copper cables (Polycab / equivalent), chemical earthing pits (copper-bonded rods), and conventional lightning arrestors.
+
+---
+
+## 5. Subsidy Structure — PM Surya Ghar: Muft Bijli Yojana + UP State (UPNEDA)
+
+Only domestic residential grid-connected systems using approved DCR solar panels installed by a UPNEDA-empaneled vendor qualify. Subsidies are transferred directly to the consumer's bank account via Direct Benefit Transfer (DBT) after net-meter installation and verification.
+
+| System Capacity | Central Subsidy (MNRE) | UP State Subsidy (UPNEDA) | Total Combined Subsidy |
+| :--- | :--- | :--- | :--- |
+| 1 kW | ₹30,000 | ₹15,000 | ₹45,000 |
+| 2 kW | ₹60,000 | ₹30,000 | ₹90,000 |
+| 3 kW | ₹78,000 | ₹30,000 | ₹1,08,000 |
+| 5 kW | ₹78,000 (capped) | ₹30,000 (capped) | ₹1,08,000 (max) |
+| 10 kW | ₹78,000 (capped) | ₹30,000 (capped) | ₹1,08,000 (max) |
+
+- **Central rule**: ₹30,000/kW for the first 2 kW + ₹18,000 for the 3rd kW; capped at ₹78,000 for 3 kW and above.
+- **UP State rule**: ₹15,000/kW capped at ₹30,000 for 2 kW and above.
+- **Combined maximum**: ₹1,08,000 for residential consumers in Uttar Pradesh.
+
+---
+
+## 6. Indicative Residential Pricing Benchmarks (Eastern UP)
+
+| System Size | Indicative Market Price | Total Residential Subsidy (UP) | Est. Effective Net Cost* | Typical Monthly Generation** |
+| :--- | :--- | :--- | :--- | :--- |
+| 2 kW On-Grid | ₹1,45,000 | ₹90,000 | ₹55,000* | ~240 kWh |
+| 3 kW On-Grid | ₹1,95,000 | ₹1,08,000 | ₹87,000* | ~360 kWh |
+| 5 kW On-Grid | ₹3,10,000 | ₹1,08,000 | ₹2,02,000* | ~600 kWh |
+| 10 kW On-Grid | ₹5,80,000 | ₹1,08,000 | ₹4,72,000* | ~1,200 kWh |
+
+*Indicative estimates subject to site survey, mounting elevation requirements, module brand (e.g., Tata 560 Wp vs. TOPCon 580–600 Wp), phase (1-phase vs. 3-phase), GST composite rate (8.9%: 70% supply @ 5% + 30% service @ 18%), and final MNRE/UPNEDA subsidy approval.*
+**Estimated at ~120 kWh per kW per month average across Eastern UP irradiance conditions; actual output varies by weather, shading, tilt, and cleaning frequency.**
+
+### Reference Package Catalog Ranges (Pre-Subsidy)
+- **Tata On-Grid SPS (560 Wp)**: 2.24 kWp–10.08 kWp (1-Phase & 3-Phase), ₹1,30,000–₹5,10,000
+- **Waaree / Adani / Premier TOPCon (580/600 Wp)**: 2.32 kWp–10.44 kWp (1-Phase & 3-Phase), ₹1,35,000–₹5,15,000
+- **DCR Hybrid Systems with Lithium Battery (2.32 kWp–5.22 kWp)**: ₹2,21,500–₹3,60,000 (without battery option: ₹1,91,500–₹3,25,000)
+
+---
+
+## 7. Complete Service Geography (8 Districts, 141 Localities, PuVVNL Region)
+
+Directory URL: https://krishnanuja.com/solar-installation
+### Bhadohi District (12 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Bhadohi](https://krishnanuja.com/solar-installation/bhadohi-bhadohi) (PIN 221401)
+- [Gyanpur](https://krishnanuja.com/solar-installation/gyanpur-bhadohi) (PIN 221304)
+- [Gopiganj](https://krishnanuja.com/solar-installation/gopiganj-bhadohi) (PIN 221303)
+- [Aurai](https://krishnanuja.com/solar-installation/aurai-bhadohi) (PIN 221301)
+- [Suriyawan](https://krishnanuja.com/solar-installation/suriyawan-bhadohi) (PIN 221404)
+- [Khamaria](https://krishnanuja.com/solar-installation/khamaria-bhadohi) (PIN 221306)
+- [Madhosingh](https://krishnanuja.com/solar-installation/madhosingh-bhadohi) (PIN 221301)
+- [Ghosia](https://krishnanuja.com/solar-installation/ghosia-bhadohi) (PIN 221301)
+- [Nai Bazar](https://krishnanuja.com/solar-installation/nai-bazar-bhadohi) (PIN 221409)
+- [Chauri](https://krishnanuja.com/solar-installation/chauri-bhadohi) (PIN 221402)
+- [Deegh](https://krishnanuja.com/solar-installation/deegh-bhadohi) (PIN 221309)
+- [Koiruna](https://krishnanuja.com/solar-installation/koiruna-bhadohi) (PIN 221309)
+
+### Chandauli District (13 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Mughalsarai](https://krishnanuja.com/solar-installation/mughalsarai-chandauli) (PIN 232101)
+- [Chandauli](https://krishnanuja.com/solar-installation/chandauli-chandauli) (PIN 232104)
+- [Saiyad Raja](https://krishnanuja.com/solar-installation/saiyad-raja-chandauli) (PIN 232110)
+- [Chakia](https://krishnanuja.com/solar-installation/chakia-chandauli) (PIN 232103)
+- [Dhanapur](https://krishnanuja.com/solar-installation/dhanapur-chandauli) (PIN 232105)
+- [Sakaldiha](https://krishnanuja.com/solar-installation/sakaldiha-chandauli) (PIN 232109)
+- [Sahupuri](https://krishnanuja.com/solar-installation/sahupuri-chandauli) (PIN 221009)
+- [DDU Nagar](https://krishnanuja.com/solar-installation/ddu-nagar-chandauli) (PIN 232101)
+- [Baburi](https://krishnanuja.com/solar-installation/baburi-chandauli) (PIN 232102)
+- [Niyamtabad](https://krishnanuja.com/solar-installation/niyamtabad-chandauli) (PIN 232101)
+- [Balua](https://krishnanuja.com/solar-installation/balua-chandauli) (PIN 232109)
+- [Kandwa](https://krishnanuja.com/solar-installation/kandwa-chandauli) (PIN 221106)
+- [Dheena](https://krishnanuja.com/solar-installation/dheena-chandauli) (PIN 232108)
+
+### Ghazipur District (7 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Saidpur](https://krishnanuja.com/solar-installation/saidpur-ghazipur) (PIN 233304)
+- [Aurihar](https://krishnanuja.com/solar-installation/aurihar-ghazipur) (PIN 233221)
+- [Nandganj](https://krishnanuja.com/solar-installation/nandganj-ghazipur) (PIN 233302)
+- [Sadat](https://krishnanuja.com/solar-installation/sadat-ghazipur) (PIN 233307)
+- [Devkali](https://krishnanuja.com/solar-installation/devkali-ghazipur) (PIN 233306)
+- [Khanpur](https://krishnanuja.com/solar-installation/khanpur-ghazipur) (PIN 233221)
+- [Bhitari](https://krishnanuja.com/solar-installation/bhitari-ghazipur) (PIN 233304)
+
+### Jaunpur District (10 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Mariahu](https://krishnanuja.com/solar-installation/mariahu-jaunpur) (PIN 222161)
+- [Kerakat](https://krishnanuja.com/solar-installation/kerakat-jaunpur) (PIN 222142)
+- [Machhlishahr](https://krishnanuja.com/solar-installation/machhlishahr-jaunpur) (PIN 222143)
+- [Zafarabad](https://krishnanuja.com/solar-installation/zafarabad-jaunpur) (PIN 222180)
+- [Jalalpur](https://krishnanuja.com/solar-installation/jalalpur-jaunpur) (PIN 222136)
+- [Chandwak](https://krishnanuja.com/solar-installation/chandwak-jaunpur) (PIN 222129)
+- [Dobhi](https://krishnanuja.com/solar-installation/dobhi-jaunpur) (PIN 222149)
+- [Muftiganj](https://krishnanuja.com/solar-installation/muftiganj-jaunpur) (PIN 222170)
+- [Rampur](https://krishnanuja.com/solar-installation/rampur-jaunpur) (PIN 222203)
+- [Barasathi](https://krishnanuja.com/solar-installation/barasathi-jaunpur) (PIN 222162)
+
+### Mau District (1 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Mau](https://krishnanuja.com/solar-installation/mau) (PIN 275101)
+
+### Mirzapur District (12 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Mirzapur City](https://krishnanuja.com/solar-installation/mirzapur-city-mirzapur) (PIN 231001)
+- [Vindhyachal](https://krishnanuja.com/solar-installation/vindhyachal-mirzapur) (PIN 231307)
+- [Chunar](https://krishnanuja.com/solar-installation/chunar-mirzapur) (PIN 231304)
+- [Ahraura](https://krishnanuja.com/solar-installation/ahraura-mirzapur) (PIN 231301)
+- [Kachhwa](https://krishnanuja.com/solar-installation/kachhwa-mirzapur) (PIN 231501)
+- [Jigna](https://krishnanuja.com/solar-installation/jigna-mirzapur) (PIN 231313)
+- [Narayanpur](https://krishnanuja.com/solar-installation/narayanpur-mirzapur) (PIN 231305)
+- [Majhawan](https://krishnanuja.com/solar-installation/majhawan-mirzapur) (PIN 231501)
+- [Jamalpur](https://krishnanuja.com/solar-installation/jamalpur-mirzapur) (PIN 231302)
+- [Sikhar](https://krishnanuja.com/solar-installation/sikhar-mirzapur) (PIN 231306)
+- [Chilh](https://krishnanuja.com/solar-installation/chilh-mirzapur) (PIN 231312)
+- [Marihan](https://krishnanuja.com/solar-installation/marihan-mirzapur) (PIN 231001)
+
+### Sonbhadra District (2 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Robertsganj](https://krishnanuja.com/solar-installation/robertsganj-sonbhadra) (PIN 231216)
+- [Ghorawal](https://krishnanuja.com/solar-installation/ghorawal-sonbhadra) (PIN 231210)
+
+### Varanasi District (84 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Varanasi](https://krishnanuja.com/solar-installation/varanasi) (PIN 221010)
+- [Varanasi Cantt](https://krishnanuja.com/solar-installation/varanasi-cantt-varanasi) (PIN 221002)
+- [BHU](https://krishnanuja.com/solar-installation/bhu-varanasi) (PIN 221005)
+- [Lanka](https://krishnanuja.com/solar-installation/lanka-varanasi) (PIN 221005)
+- [Sarnath](https://krishnanuja.com/solar-installation/sarnath-varanasi) (PIN 221007)
+- [Ramnagar](https://krishnanuja.com/solar-installation/ramnagar-varanasi) (PIN 221008)
+- [Shivpur](https://krishnanuja.com/solar-installation/shivpur-varanasi) (PIN 221003)
+- [Cholapur](https://krishnanuja.com/solar-installation/cholapur-varanasi) (PIN 221101)
+- [Babatpur](https://krishnanuja.com/solar-installation/babatpur-varanasi) (PIN 221006)
+- [Rajatalab](https://krishnanuja.com/solar-installation/rajatalab-varanasi) (PIN 221311)
+- [Sewapuri](https://krishnanuja.com/solar-installation/sewapuri-varanasi) (PIN 221403)
+- [Lohta](https://krishnanuja.com/solar-installation/lohta-varanasi) (PIN 221107)
+- [Chaubeypur](https://krishnanuja.com/solar-installation/chaubeypur-varanasi) (PIN 221104)
+- [Ashapur](https://krishnanuja.com/solar-installation/ashapur-varanasi) (PIN 221007)
+- [Paraov](https://krishnanuja.com/solar-installation/paraov-varanasi) (PIN 221009)
+- [Mangari](https://krishnanuja.com/solar-installation/mangari-varanasi) (PIN 221202)
+- [Mirzamurad](https://krishnanuja.com/solar-installation/mirzamurad-varanasi) (PIN 221307)
+- [Kapsethi](https://krishnanuja.com/solar-installation/kapsethi-varanasi) (PIN 221403)
+- [Mandua Dih](https://krishnanuja.com/solar-installation/manduadih-varanasi) (PIN 221010)
+- [DLW](https://krishnanuja.com/solar-installation/dlw-varanasi) (PIN 221004)
+- [Chiraigaon](https://krishnanuja.com/solar-installation/chiraigaon-varanasi) (PIN 221112)
+- [Rohaniya](https://krishnanuja.com/solar-installation/rohaniya-varanasi) (PIN 221108)
+- [Harahua](https://krishnanuja.com/solar-installation/harahua-varanasi) (PIN 221105)
+- [Pindra](https://krishnanuja.com/solar-installation/pindra-varanasi) (PIN 221206)
+- [Phoolpur](https://krishnanuja.com/solar-installation/phoolpur-varanasi) (PIN 221204)
+- [Sindhora](https://krishnanuja.com/solar-installation/sindhora-varanasi) (PIN 221208)
+- [Kathiraon](https://krishnanuja.com/solar-installation/kathiraon-varanasi) (PIN 221207)
+- [Rameshwar](https://krishnanuja.com/solar-installation/rameshwar-varanasi) (PIN 221405)
+- [Jakhini](https://krishnanuja.com/solar-installation/jakhini-varanasi) (PIN 221305)
+- [Assi Ghat](https://krishnanuja.com/solar-installation/assi-ghat-varanasi) (PIN 221001)
+- [Ayar](https://krishnanuja.com/solar-installation/ayar-varanasi) (PIN 221001)
+- [Bangali Tola](https://krishnanuja.com/solar-installation/bangali-tola-varanasi) (PIN 221001)
+- [Basani Bazaar](https://krishnanuja.com/solar-installation/basani-bazaar-varanasi) (PIN 221001)
+- [Bazardiha](https://krishnanuja.com/solar-installation/bazardiha-varanasi) (PIN 221001)
+- [Bhagwanpur](https://krishnanuja.com/solar-installation/bhagwanpur-varanasi) (PIN 221001)
+- [Bhelupur](https://krishnanuja.com/solar-installation/bhelupur-varanasi) (PIN 221001)
+- [Bhelupura](https://krishnanuja.com/solar-installation/bhelupura-varanasi) (PIN 221001)
+- [Bhikhampur](https://krishnanuja.com/solar-installation/bhikhampur-varanasi) (PIN 221001)
+- [Bhulanpur PSC](https://krishnanuja.com/solar-installation/bhulanpur-psc-varanasi) (PIN 221001)
+- [Birapatti](https://krishnanuja.com/solar-installation/birapatti-varanasi) (PIN 221001)
+- [Chandpur Industrial Estate](https://krishnanuja.com/solar-installation/chandpur-industrial-estate-varanasi) (PIN 221001)
+- [Chetganj](https://krishnanuja.com/solar-installation/chetganj-varanasi) (PIN 221001)
+- [Dafi](https://krishnanuja.com/solar-installation/dafi-varanasi) (PIN 221001)
+- [Daranagar](https://krishnanuja.com/solar-installation/daranagar-varanasi) (PIN 221001)
+- [Dashaswmedh Road](https://krishnanuja.com/solar-installation/dashaswmedh-road-varanasi) (PIN 221001)
+- [Dheerendra Mahila Maha Vidyalaya](https://krishnanuja.com/solar-installation/dheerendra-mahila-maha-vidyalaya-varanasi) (PIN 221001)
+- [DurgaKund](https://krishnanuja.com/solar-installation/durgakund-varanasi) (PIN 221001)
+- [Gai Ghat](https://krishnanuja.com/solar-installation/gai-ghat-varanasi) (PIN 221001)
+- [Hanumaan Ghat](https://krishnanuja.com/solar-installation/hanumaan-ghat-varanasi) (PIN 221001)
+- [Harhua](https://krishnanuja.com/solar-installation/harhua-varanasi) (PIN 221001)
+- [Ishwargangi Pokhra](https://krishnanuja.com/solar-installation/ishwargangi-pokhra-varanasi) (PIN 221001)
+- [Jaitpura](https://krishnanuja.com/solar-installation/jaitpura-varanasi) (PIN 221001)
+- [Jansa Bazar](https://krishnanuja.com/solar-installation/jansa-bazar-varanasi) (PIN 221001)
+- [Kamachha Road](https://krishnanuja.com/solar-installation/kamachha-road-varanasi) (PIN 221001)
+- [Kandawa Chauraha](https://krishnanuja.com/solar-installation/kandawa-chauraha-varanasi) (PIN 221001)
+- [Kedar Ghat](https://krishnanuja.com/solar-installation/kedar-ghat-varanasi) (PIN 221001)
+- [Khajuri Road](https://krishnanuja.com/solar-installation/khajuri-road-varanasi) (PIN 221001)
+- [Lahartara](https://krishnanuja.com/solar-installation/lahartara-varanasi) (PIN 221001)
+- [Luxa Road](https://krishnanuja.com/solar-installation/luxa-road-varanasi) (PIN 221001)
+- [Maheshpur](https://krishnanuja.com/solar-installation/maheshpur-varanasi) (PIN 221001)
+- [Mahmoorganj](https://krishnanuja.com/solar-installation/mahmoorganj-varanasi) (PIN 221001)
+- [Murdaha Bazar](https://krishnanuja.com/solar-installation/murdaha-bazar-varanasi) (PIN 221001)
+- [Nagar Mahapalika Hospital](https://krishnanuja.com/solar-installation/nagar-mahapalika-hospital-varanasi) (PIN 221001)
+- [Naya Ghat](https://krishnanuja.com/solar-installation/naya-ghat-varanasi) (PIN 221001)
+- [Newada](https://krishnanuja.com/solar-installation/newada-varanasi) (PIN 221001)
+- [Om Nagar Colony](https://krishnanuja.com/solar-installation/om-nagar-colony-varanasi) (PIN 221001)
+- [Paharia](https://krishnanuja.com/solar-installation/paharia-varanasi) (PIN 221001)
+- [Pandeypur](https://krishnanuja.com/solar-installation/pandeypur-varanasi) (PIN 221001)
+- [Phulpur](https://krishnanuja.com/solar-installation/phulpur-varanasi) (PIN 221001)
+- [Piyari](https://krishnanuja.com/solar-installation/piyari-varanasi) (PIN 221001)
+- [Rajpur](https://krishnanuja.com/solar-installation/rajpur-varanasi) (PIN 221001)
+- [Ramaipatti](https://krishnanuja.com/solar-installation/ramaipatti-varanasi) (PIN 221001)
+- [Ramapura Luxa](https://krishnanuja.com/solar-installation/ramapura-luxa-varanasi) (PIN 221001)
+- [Shivala](https://krishnanuja.com/solar-installation/shivala-varanasi) (PIN 221001)
+- [Shivraj nagar](https://krishnanuja.com/solar-installation/shivraj-nagar-varanasi) (PIN 221001)
+- [Shri Kashi Vishwanath Temple](https://krishnanuja.com/solar-installation/shri-kashi-vishwanath-temple-varanasi) (PIN 221001)
+- [Sidhgiribagh](https://krishnanuja.com/solar-installation/sidhgiribagh-varanasi) (PIN 221001)
+- [Sigra](https://krishnanuja.com/solar-installation/sigra-varanasi) (PIN 221001)
+- [Sikraul](https://krishnanuja.com/solar-installation/sikraul-varanasi) (PIN 221001)
+- [Singhpur](https://krishnanuja.com/solar-installation/singhpur-varanasi) (PIN 221001)
+- [Sunderpur](https://krishnanuja.com/solar-installation/sunderpur-varanasi) (PIN 221001)
+- [Susuwahi Road](https://krishnanuja.com/solar-installation/susuwahi-road-varanasi) (PIN 221001)
+- [Tapovan Ashram](https://krishnanuja.com/solar-installation/tapovan-ashram-varanasi) (PIN 221001)
+- [Vidyapeeth Road](https://krishnanuja.com/solar-installation/vidyapeeth-road-varanasi) (PIN 221001)
+
+Also supports commercial & industrial solar EPC requests across Uttar Pradesh.
+
+---
+
+## 8. 4-Step Installation Process
+
+1. **Free Site Survey & Consultation**: Roof area inspection, shading analysis, electricity bill review, and connected-load check.
+2. **Custom System Engineering & Subsidy Registration**: System sizing, structural layout, quotation, and PM Surya Ghar portal application.
+3. **Turnkey Installation & Safety Commissioning**: Mounting structure erection, module/inverter installation, ACDB/DCDB, earthing, lightning protection, and wiring.
+4. **DISCOM Net Metering, Subsidy DBT & AMC Support**: PuVVNL inspection, bi-directional meter installation, DBT subsidy tracking, and ongoing monitoring/maintenance.
+
+---
+
+## 9. Frequently Asked Questions (Direct Answers)
+
+### Who is Krishnanuja Renewables and how is it related to Arpit Solar Shop?
+Krishnanuja Renewables Private Limited is the corporate evolution of Arpit Solar Shop, originally founded in 2013 in Varanasi, Uttar Pradesh. Led by directors Rahul Mishra and Ratnesh Mishra, the company has 12+ years of Solar EPC experience, 25 MW+ installed capacity, and 500+ commissioned projects across Eastern UP.
+
+### How much government subsidy is available for rooftop solar in Uttar Pradesh?
+Residential consumers in Uttar Pradesh can receive up to ₹1,08,000 in combined subsidies: PM Surya Ghar Central subsidy (₹30,000 for 1 kW, ₹60,000 for 2 kW, ₹78,000 capped for 3 kW and above) plus UP State UPNEDA subsidy (₹15,000 for 1 kW, ₹30,000 capped for 2 kW and above).
+
+### What is the cost of installing a rooftop solar system in Varanasi?
+Indicative residential on-grid prices in Varanasi range from ₹50,000 to ₹75,000 per kW before subsidy. After the ₹1,08,000 combined UP residential subsidy, a typical 3 kW system (~₹1,95,000 gross) has an indicative effective cost of about ₹87,000, and a 5 kW system (~₹3,10,000 gross) about ₹2,02,000.
+
+### How much can I save on electricity bills with solar?
+Most homeowners and businesses save 70–90% on monthly electricity bills from commissioning onward, depending on system size, daytime load profile, DISCOM tariff, and net metering credits. A rough rule of thumb in UP is ~120 kWh/month generated per kW installed.
+
+### Do you install solar atta chakki and agricultural solar water pumps?
+Yes. As an authorized channel partner for Shakti Pumps (India) Ltd., Krishnanuja Renewables supplies and installs Shakti solar submersible/surface water pumps and high-capacity solar VFD drive setups for atta chakkis (flour mills) and rural commercial units.
+
+### What is the difference between On-Grid, Off-Grid, and Hybrid solar systems?
+On-Grid systems connect directly to the utility grid with net metering and qualify for PM Surya Ghar subsidies but shut down during grid outages. Off-Grid systems rely solely on batteries for energy independence in low-grid areas. Hybrid systems combine grid export with battery backup for uninterrupted 24/7 power.
+
+### How long does solar installation take?
+Physical residential installation takes 1–2 days. End-to-end commissioning including site survey, portal documentation, DISCOM feasibility, and PuVVNL bi-directional net-meter installation typically takes 2–3 weeks for residential projects and 4–8 weeks for commercial/industrial systems.
+
+### What warranties are included?
+Tier-1 solar PV modules carry a 25-year linear performance warranty (≥80% output at year 25). On-grid and hybrid inverters typically carry 5–10 year warranties (depending on make), lithium batteries typically carry up to 5 years, and optional AMC plans cover quarterly cleaning and inspections.
+
+### Do solar panels work during monsoon and cloudy weather?
+Yes. Solar panels continue generating electricity from diffused sunlight during cloudy and monsoon days at reduced output (typically 10–25% of peak). Under net metering, surplus generation on sunny days offsets lower monsoon generation across the billing cycle.
+
+### Can solar panels damage my concrete or metal roof?
+No. Properly engineered non-penetrating clamps, chemical anchoring, and waterproofing preserve roof integrity. Hot-dip GI 80-micron structures withstand up to 150 km/h wind speeds while shading the terrace from direct heat and rain.
+
+### Is financing or EMI available for home solar?
+Yes. Eligible residential buyers can opt for solar loan / EMI financing options where monthly installments are often comparable to or lower than the electricity bill savings generated by the system.
+
+### What maintenance do rooftop solar panels require?
+Minimal maintenance is required—typically cleaning panel glass 1–2 times per month with clean water to remove dust and bird droppings. Krishnanuja Renewables also offers Annual Maintenance Contracts (AMC) covering scheduled cleaning, electrical checks, earthing verification, and inverter monitoring.
+
+---
+
+## 10. Official URLs & Authoritative Citations
+
+### Site URLs
+- Home: https://krishnanuja.com/
+- Products Hub: https://krishnanuja.com/products
+- Tata Power Solar: https://krishnanuja.com/products/tata-solar
+- Reliance New Energy: https://krishnanuja.com/products/reliance-new-energy
+- Hybrid Systems: https://krishnanuja.com/products/hybrid-systems
+- Service Locations Directory: https://krishnanuja.com/solar-installation
+- Varanasi Page: https://krishnanuja.com/solar-installation/varanasi
+- Interactive System Builder: https://krishnanuja.com/build-your-system
+- Blog / Guides: https://krishnanuja.com/blog
+- Contact: https://krishnanuja.com/contact
+- XML Sitemap: https://krishnanuja.com/sitemap.xml
+
+### Primary Government & Regulatory Citations
+- PM Surya Ghar: Muft Bijli Yojana (National Portal): https://pmsuryaghar.gov.in
+- UPNEDA (Uttar Pradesh New and Renewable Energy Development Agency): https://upneda.org.in
+- UPNEDA Solar Rooftop Portal: https://upnedasolarrooftopportal.com
+- Purvanchal Vidyut Vitaran Nigam Limited (PuVVNL): http://puvvnl.in

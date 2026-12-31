@@ -58,9 +58,9 @@ export default function Navbar() {
               />
             </div>
             <div>
-              <h1 className="text-base font-bold tracking-tight text-foreground leading-tight">
+              <p className="text-base font-bold tracking-tight text-foreground leading-tight">
                 Krishnanuja <span className="text-primary">Renewables</span>
-              </h1>
+              </p>
               <p className="text-[10px] text-muted-foreground font-semibold uppercase tracking-wider">
                 Pvt. Ltd. • Solar EPC
               </p>

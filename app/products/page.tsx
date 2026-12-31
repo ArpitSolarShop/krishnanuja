@@ -8,6 +8,9 @@ import { CheckCircle2, ArrowRight, ShieldCheck, Sun } from "lucide-react";
 import MarketingLayout from "@/components/layout/MarketingLayout";
 import { createMetadata } from "@/lib/seo/metadata";
 import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
+import JsonLd from "@/components/seo/JsonLd";
+import { siteConfig } from "@/lib/seo/config";
+import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo/schema";
 
 export const metadata: Metadata = createMetadata({
   title: "Tier-1 Solar Products & Brands | Krishnanuja Renewables",
@@ -88,6 +91,29 @@ const PRODUCTS = [
 ];
 
 export default function ProductsPage() {
+  const collectionSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${siteConfig.url}/products/#webpage`,
+    name: "Tier-1 Solar Products & Brands | Krishnanuja Renewables",
+    url: `${siteConfig.url}/products`,
+    inLanguage: "en-IN",
+    dateModified: siteConfig.contentLastUpdated,
+    isPartOf: { "@id": WEBSITE_ID },
+    publisher: { "@id": ORGANIZATION_ID },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: PRODUCTS.map((product, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: product.brand,
+        url: product.slug.startsWith("/products/")
+          ? `${siteConfig.url}${product.slug}`
+          : `${siteConfig.url}/products`,
+      })),
+    },
+  };
+
   return (
     <MarketingLayout>
       <BreadcrumbSchema
@@ -96,7 +122,8 @@ export default function ProductsPage() {
           { name: "Products", url: "/products" },
         ]}
       />
-      <div className="min-h-screen bg-background pt-20">
+      <JsonLd id="products-collection-schema" data={collectionSchema} />
+      <main className="min-h-screen bg-background pt-20">
         {/* Hero Section */}
         <div className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden border-b border-border/50">
           <div className="absolute inset-0 bg-gradient-to-b from-secondary/50 to-background pointer-events-none" />
@@ -223,7 +250,7 @@ export default function ProductsPage() {
             </div>
           </div>
         </div>
-      </div>
+      </main>
     </MarketingLayout>
   );
 }

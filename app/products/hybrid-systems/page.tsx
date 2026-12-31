@@ -29,9 +29,12 @@ export default function HybridSolarPage() {
   const hybridProductSchema = generateProductSchema({
     name: "Krishnanuja Hybrid Solar System with Battery Backup",
     description:
-      "Smart 24/7 hybrid energy solution combining high-efficiency rooftop solar modules, hybrid bi-directional inverter, and lithium-ion battery storage.",
+      "Smart 24/7 hybrid solar systems (2.32 kWp–5.22 kWp DCR TOPCon) combining rooftop solar modules, hybrid inverter, and optional LiFePO4 battery storage with net metering.",
     brand: "Krishnanuja Renewables",
     image: "/Hybrid.webp",
+    url: "/products/hybrid-systems",
+    lowPrice: 191500,
+    highPrice: 360000,
     category: "Hybrid Solar Energy Systems",
   });
 

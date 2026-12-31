@@ -11,38 +11,50 @@ const services = [
   {
     icon: Home,
     title: "Residential Rooftop",
-    description: "Transform your home into a powerhouse. Save up to 90% on electricity bills.",
+    description: "Transform your home into a powerhouse. Save up to 90% on electricity bills with PM Surya Ghar + UP State subsidies.",
     image: "/hero-solar.png",
+    href: "/solar-installation",
+    cta: "Check local prices & subsidy",
   },
   {
     icon: Building2,
     title: "Commercial Solar",
-    description: "Reduce operational costs and boost your green credentials.",
+    description: "Reduce operational costs and boost your green credentials for hotels, hospitals, schools, and offices.",
     image: "/commercial-solar.png",
+    href: "/#get-quote",
+    cta: "Request commercial quote",
   },
   {
     icon: Factory,
     title: "Ground Mounted",
-    description: "Large-scale solar power plants engineered for maximum output.",
+    description: "Large-scale industrial and utility solar power plants engineered for maximum annual energy output.",
     image: "/solar-farm.png",
+    href: "/build-your-system",
+    cta: "Design your system",
   },
   {
     icon: Battery,
     title: "Hybrid Storage",
-    description: "Combine solar with battery storage for uninterrupted power supply.",
+    description: "Combine rooftop solar with LiFePO4 battery storage for uninterrupted 24/7 power supply and net metering.",
     image: "/hero-solar.png",
+    href: "/products/hybrid-systems",
+    cta: "Explore hybrid systems",
   },
   {
     icon: Sun,
     title: "Agricultural Pumps & Atta Chakki",
     description: "Shakti solar pumps and heavy-duty solar atta chakki (flour mill) solutions eliminating recurring diesel costs.",
     image: "/solar-farm.png",
+    href: "/#solar-guide",
+    cta: "Compare solar options",
   },
   {
     icon: Droplets,
     title: "Water Heating",
-    description: "Efficient solar water heating systems for homes, hotels, and hospitals.",
+    description: "Efficient solar water heating systems for homes, hotels, and hospitals across Eastern Uttar Pradesh.",
     image: "/commercial-solar.png",
+    href: "/contact",
+    cta: "Book free consultation",
   },
 ];
 
@@ -86,8 +98,8 @@ export default function ServicesSection() {
                   {service.description}
                 </p>
                 <div className="mt-8 pt-6 border-t border-border">
-                  <Link href="#contact" className="inline-flex items-center text-primary font-medium group/link">
-                    Learn more 
+                  <Link href={service.href} className="inline-flex items-center text-primary font-medium group/link">
+                    {service.cta}
                     <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover/link:translate-x-1" />
                   </Link>
                 </div>

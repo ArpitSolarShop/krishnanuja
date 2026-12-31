@@ -30,6 +30,7 @@ export default function RelianceNewEnergyPage() {
       "Next-generation solar photovoltaics backed by Reliance New Energy and REC Group for sustainable residential and commercial power.",
     brand: "Reliance New Energy",
     image: "/assets/reliance/newenergy-banner.jpg",
+    url: "/products/reliance-new-energy",
     category: "Solar Photovoltaic Solutions",
   });
 

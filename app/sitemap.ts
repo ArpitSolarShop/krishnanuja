@@ -1,23 +1,43 @@
 import type { MetadataRoute } from "next";
 import locations from "@/data/locations.json";
 import { publicStaticRoutes } from "@/lib/site-navigation";
-import { siteConfig } from "@/lib/seo/config";
+import { heroVideos, siteConfig } from "@/lib/seo/config";
 import { prisma } from "@/lib/prisma";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = siteConfig.url;
+  const stableLastMod = new Date(siteConfig.contentLastUpdated);
+  const legalLastMod = new Date(siteConfig.legalLastUpdated);
 
-  // 1. Static Routes with priority weights
+  // 1. Static Routes with accurate lastModified timestamps + image & video sitemap entries
   const staticRoutes: MetadataRoute.Sitemap = publicStaticRoutes.map((route) => {
     let priority = 0.8;
     let changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] = "weekly";
+    let lastModified = stableLastMod;
+    let images: string[] | undefined;
 
     if (route === "/") {
       priority = 1.0;
-      changeFrequency = "daily";
+      changeFrequency = "weekly";
+      images = [
+        `${baseUrl}/solar-farm.png`,
+        `${baseUrl}/hero-solar.png`,
+        `${baseUrl}/commercial-solar.png`,
+        `${baseUrl}/assets/projects/c1.jpg`,
+        `${baseUrl}/assets/projects/c3.jpg`,
+      ];
+    } else if (route === "/products") {
+      priority = 0.9;
+      changeFrequency = "weekly";
+      images = [
+        `${baseUrl}/Tata%20Power%20Solar.webp`,
+        `${baseUrl}/Reliance.webp`,
+        `${baseUrl}/Waree.webp`,
+        `${baseUrl}/Hybrid.webp`,
+      ];
     } else if (
       route === "/solar-installation" ||
-      route.startsWith("/products") ||
+      route.startsWith("/products/") ||
       route === "/build-your-system"
     ) {
       priority = 0.9;
@@ -31,25 +51,36 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     } else if (route === "/privacy-policy" || route === "/terms-and-conditions") {
       priority = 0.3;
       changeFrequency = "yearly";
+      lastModified = legalLastMod;
     }
 
     return {
       url: `${baseUrl}${route === "/" ? "" : route}`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency,
       priority,
+      ...(images && { images }),
+      ...(route === "/" && {
+        videos: heroVideos.map((v) => ({
+          title: v.title,
+          thumbnail_loc: `${baseUrl}${v.poster}`,
+          description: v.description,
+          content_loc: `${baseUrl}${v.src}`,
+          publication_date: v.uploadDate,
+        })),
+      }),
     };
   });
 
-  // 2. Programmatic Location SEO routes
+  // 2. Programmatic Location SEO routes (141 localities across 8 UP districts)
   const locationRoutes: MetadataRoute.Sitemap = locations.map((location) => ({
     url: `${baseUrl}/solar-installation/${location.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "weekly" as const,
+    lastModified: stableLastMod,
+    changeFrequency: "monthly" as const,
     priority: 0.85,
   }));
 
-  // 3. Dynamic Published Blog Posts from Database
+  // 3. Dynamic Published Blog Posts from Database (real DB updatedAt timestamps)
   let blogRoutes: MetadataRoute.Sitemap = [];
   try {
     const posts = await prisma.blogPost.findMany({
@@ -57,13 +88,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       select: {
         slug: true,
         updatedAt: true,
+        publishedAt: true,
         createdAt: true,
       },
     });
 
     blogRoutes = posts.map((post) => ({
       url: `${baseUrl}/blog/${post.slug}`,
-      lastModified: post.updatedAt || post.createdAt,
+      lastModified: post.updatedAt || post.publishedAt || post.createdAt,
       changeFrequency: "monthly" as const,
       priority: 0.75,
     }));

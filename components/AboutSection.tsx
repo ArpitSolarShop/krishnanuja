@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { CheckCircle, Award, Users, Globe } from "lucide-react";
+import Link from "next/link";
+import { CheckCircle, Award, Users, Globe, ArrowRight } from "lucide-react";
 
 export default function AboutSection() {
   return (
@@ -25,7 +26,15 @@ export default function AboutSection() {
                 Today, we have evolved into <strong>Krishnanuja Renewables Pvt. Ltd.</strong>, a private limited company guided by directors <strong>Rahul and Ratnesh Mishra</strong>. With over <strong>25MW</strong> of successfully installed projects, we continue our legacy of empowering homes and businesses across India.
               </p>
               <p>
-                We are proud to be an officially empaneled agency by <strong>UPNEDA</strong> and channel partners for industry leaders like Reliance New Energy, Shakti Pumps, and Tata Power Solar.
+                We are proud to be an officially empaneled agency by <strong>UPNEDA</strong> and channel partners for industry leaders like Reliance New Energy, Shakti Pumps, and Tata Power Solar. View our{" "}
+                <Link href="/products" className="text-primary font-semibold hover:underline">
+                  Tier-1 solar products
+                </Link>{" "}
+                or explore our{" "}
+                <Link href="/solar-installation" className="text-primary font-semibold hover:underline">
+                  141 Eastern UP service locations
+                </Link>
+                .
               </p>
             </div>
 
@@ -45,6 +54,21 @@ export default function AboutSection() {
                   </div>
                 </div>
               ))}
+            </div>
+
+            <div className="pt-2 flex flex-wrap gap-4">
+              <Link
+                href="/solar-installation"
+                className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+              >
+                Explore 141 UP Service Locations <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/build-your-system"
+                className="inline-flex items-center gap-1.5 text-sm font-bold text-foreground hover:text-primary transition-colors"
+              >
+                Try Interactive System Builder <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
           </div>
 

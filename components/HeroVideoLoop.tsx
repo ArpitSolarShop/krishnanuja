@@ -13,41 +13,11 @@ import {
   Sparkles,
 } from "lucide-react";
 
-export interface HeroClip {
-  src: string;
-  title: string;
-  location: string;
-  system: string;
-  highlight: string;
-  poster: string;
-}
+import { heroVideos } from "@/lib/seo/config";
 
-const clips: HeroClip[] = [
-  {
-    src: "/videos/Solar_Video_Ready_Arpit_Solar.mp4",
-    title: "Varanasi Rooftop Solar EPC Walkthrough",
-    location: "Varanasi, Uttar Pradesh",
-    system: "10 kW Bifacial Solar Plant",
-    highlight: "Saves ₹12,000+/Month with Net Metering",
-    poster: "/solar-farm.png",
-  },
-  {
-    src: "/videos/Arpit_Solar_Shop_Installation_Video.mp4",
-    title: "Precision Mounting & Structure Assembly",
-    location: "Kadipur / Shivpur, Varanasi",
-    system: "Hot-Dip Galvanized Iron Structure",
-    highlight: "150 km/h Wind Resistance • Zero Roof Leakage",
-    poster: "/commercial-solar.png",
-  },
-  {
-    src: "/videos/Logo_T_Shirt_Video_Enhancement.mp4",
-    title: "Krishnanuja Field Engineers & Commissioning",
-    location: "Uttar Pradesh Projects",
-    system: "Turnkey DISCOM Synchronization",
-    highlight: "UPNEDA & PM Surya Ghar Approved Vendor",
-    poster: "/hero-solar.png",
-  },
-];
+export type HeroClip = (typeof heroVideos)[number];
+
+const clips = heroVideos;
 
 export default function HeroVideoLoop() {
   const [currentIndex, setCurrentIndex] = useState(0);

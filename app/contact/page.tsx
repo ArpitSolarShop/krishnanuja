@@ -5,17 +5,18 @@ import { createMetadata } from "@/lib/seo/metadata";
 import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 import JsonLd from "@/components/seo/JsonLd";
 import { siteConfig } from "@/lib/seo/config";
+import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo/schema";
 
 export const metadata: Metadata = createMetadata({
-  title: "Contact Us | Krishnanuja Renewables Solar EPC",
+  title: "Contact Us | Krishnanuja Renewables Solar EPC Varanasi",
   description:
-    "Get in touch with Krishnanuja Renewables for rooftop solar consultation, free site surveys, PM Surya Ghar subsidy assistance, and customized quotes.",
+    "Contact Krishnanuja Renewables (formerly Arpit Solar Shop) in Shivpur, Varanasi for free rooftop solar surveys, PM Surya Ghar + UP State subsidy guidance, and custom EPC quotes.",
   path: "/contact",
   keywords: [
     "contact Krishnanuja Renewables",
     "solar consultation Varanasi",
-    "solar installer phone number",
-    "rooftop solar site visit",
+    "solar installer phone number Varanasi",
+    "rooftop solar site visit Shivpur",
   ],
 });
 
@@ -23,22 +24,13 @@ export default function ContactPage() {
   const contactSchema = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
+    "@id": `${siteConfig.url}/contact/#webpage`,
     name: `Contact ${siteConfig.name}`,
     url: `${siteConfig.url}/contact`,
-    mainEntity: {
-      "@type": "HomeAndConstructionBusiness",
-      name: siteConfig.legalName,
-      telephone: siteConfig.phone,
-      email: siteConfig.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: siteConfig.address.streetAddress,
-        addressLocality: siteConfig.address.addressLocality,
-        addressRegion: siteConfig.address.addressRegion,
-        postalCode: siteConfig.address.postalCode,
-        addressCountry: siteConfig.address.addressCountry,
-      },
-    },
+    inLanguage: "en-IN",
+    dateModified: siteConfig.contentLastUpdated,
+    isPartOf: { "@id": WEBSITE_ID },
+    mainEntity: { "@id": ORGANIZATION_ID },
   };
 
   return (
@@ -50,7 +42,9 @@ export default function ContactPage() {
         ]}
       />
       <JsonLd id="contact-schema" data={contactSchema} />
-      <ContactSection />
+      <main className="pt-20">
+        <ContactSection headingAs="h1" />
+      </main>
     </MarketingLayout>
   );
 }

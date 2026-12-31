@@ -6,7 +6,14 @@ import {
   CheckCircle, ArrowRight
 } from "lucide-react";
 
-export default function ContactSection() {
+import { siteConfig } from "@/lib/seo/config";
+
+interface ContactSectionProps {
+  headingAs?: "h1" | "h2";
+}
+
+export default function ContactSection({ headingAs = "h2" }: ContactSectionProps) {
+  const HeadingTag = headingAs;
   const [submitted, setSubmitted] = useState(false);
   const [formData, setFormData] = useState({
     name: "", email: "", phone: "", city: "", message: "", systemType: "residential"
@@ -45,9 +52,9 @@ export default function ContactSection() {
     <section id="contact" className="py-32 relative bg-background border-t border-border/50">
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-20 space-y-6">
-          <h2 className="text-5xl md:text-7xl font-bold tracking-tight text-foreground">
+          <HeadingTag className="text-5xl md:text-7xl font-bold tracking-tight text-foreground">
             Let&apos;s talk power.
-          </h2>
+          </HeadingTag>
           <p className="text-xl text-muted-foreground font-medium">
             Connect with our experts for a personalized solar consultation today.
           </p>
@@ -170,12 +177,12 @@ export default function ContactSection() {
             <div className="sm:col-span-2 p-8 rounded-[2rem] bg-secondary/50 border border-border/50 hover:bg-secondary/80 transition-colors flex flex-col justify-between">
               <div>
                 <MapPin className="w-8 h-8 text-primary mb-6" />
-                <h4 className="text-2xl font-bold text-foreground mb-2">Head Office</h4>
-                <p className="text-muted-foreground leading-relaxed font-medium">
+                <h3 className="text-2xl font-bold text-foreground mb-2">Head Office</h3>
+                <address className="not-italic text-muted-foreground leading-relaxed font-medium">
                   Sh16/114-25-K-2, Sharvodayanagar<br/>
                   Kadipur, Shivpur<br/>
                   Varanasi 221003 (UP), India
-                </p>
+                </address>
               </div>
               <div className="pt-6">
                 <a
@@ -191,17 +198,17 @@ export default function ContactSection() {
 
             {/* Warehouse Block */}
             <div className="p-8 rounded-[2rem] bg-secondary/50 border border-border/50 hover:bg-secondary/80 transition-colors">
-              <h4 className="text-xl font-bold text-foreground mb-2">Warehouse</h4>
-              <p className="text-muted-foreground text-sm font-medium">
+              <h3 className="text-xl font-bold text-foreground mb-2">Warehouse</h3>
+              <address className="not-italic text-muted-foreground text-sm font-medium">
                 SH15/243, Bharlai<br/>
-                Shivpur, Varanasi
-              </p>
+                Shivpur, Varanasi 221003
+              </address>
             </div>
 
             {/* Hours Block */}
             <div className="p-8 rounded-[2rem] bg-secondary/50 border border-border/50 hover:bg-secondary/80 transition-colors">
               <Clock className="w-6 h-6 text-primary mb-4" />
-              <h4 className="text-xl font-bold text-foreground mb-2">Hours</h4>
+              <h3 className="text-xl font-bold text-foreground mb-2">Hours</h3>
               <p className="text-muted-foreground text-sm font-medium">
                 Mon - Sat: 9 AM - 7 PM<br/>
                 Sunday: Closed
@@ -211,17 +218,17 @@ export default function ContactSection() {
             {/* Contact Direct */}
             <div className="sm:col-span-2 p-8 rounded-[2rem] bg-foreground text-background flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:bg-foreground/90 transition-colors">
               <div>
-                <h4 className="text-2xl font-bold mb-2">Direct Contact</h4>
-                <p className="text-background/70 font-medium">Available on WhatsApp & Phone</p>
+                <h3 className="text-2xl font-bold mb-2">Direct Contact</h3>
+                <p className="text-background/70 font-medium">Available on WhatsApp &amp; Phone</p>
               </div>
               <div className="flex flex-col gap-3">
-                <a href="tel:+919044555572" className="flex items-center gap-3 text-background hover:text-primary-foreground text-xl font-medium transition-colors">
+                <a href={`tel:${siteConfig.phone}`} className="flex items-center gap-3 text-background hover:text-primary-foreground text-xl font-medium transition-colors">
                   <Phone className="w-5 h-5 opacity-80" />
-                  +91 9044555572
+                  {siteConfig.phoneDisplay}
                 </a>
-                <a href="mailto:info@krishnanuja.com" className="flex items-center gap-3 text-background/70 hover:text-background text-sm transition-colors">
+                <a href={`mailto:${siteConfig.email}`} className="flex items-center gap-3 text-background/70 hover:text-background text-sm transition-colors">
                   <Mail className="w-4 h-4 opacity-80" />
-                  info@krishnanuja.com
+                  {siteConfig.email}
                 </a>
               </div>
             </div>
