@@ -4,6 +4,15 @@ import { publicStaticRoutes } from "@/lib/site-navigation";
 import { heroVideos, siteConfig } from "@/lib/seo/config";
 import { prisma } from "@/lib/prisma";
 
+function escapeXml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = siteConfig.url;
   const stableLastMod = new Date(siteConfig.contentLastUpdated);
@@ -62,10 +71,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...(images && { images }),
       ...(route === "/" && {
         videos: heroVideos.map((v) => ({
-          title: v.title,
-          thumbnail_loc: `${baseUrl}${v.poster}`,
-          description: v.description,
-          content_loc: `${baseUrl}${v.src}`,
+          title: escapeXml(v.title),
+          thumbnail_loc: escapeXml(`${baseUrl}${v.poster}`),
+          description: escapeXml(v.description),
+          content_loc: escapeXml(`${baseUrl}${v.src}`),
+          duration: 8,
           publication_date: v.uploadDate,
         })),
       }),

@@ -92,6 +92,7 @@ check(!read("lib/server/templates/invoice.hbs").includes("info@arpitsolar.com"),
 check(!read("app/layout.tsx").includes("FloatingChatButton"), "No duplicate floating WhatsApp widget");
 check(read("app/actions/blogs.ts").includes("requireAdminSession"), "Blog server actions enforce admin auth");
 check(read("app/blog/[slug]/page.tsx").includes("sanitizeBlogHtml"), "Blog HTML sanitized before render");
+check(read("app/sitemap.ts").includes("escapeXml(v.title)"), "sitemap.ts XML-escapes video titles/descriptions");
 
 console.log("\n=== 5. Media Payload Summary ===");
 for (const v of [
