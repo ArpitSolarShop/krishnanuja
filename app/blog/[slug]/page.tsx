@@ -12,6 +12,8 @@ import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 import JsonLd from "@/components/seo/JsonLd";
 import { generateArticleSchema } from "@/lib/seo/schema";
 import { officialCitations, officialCitationUrls } from "@/lib/seo/citations";
+import { sanitizeBlogHtml } from "@/lib/server/sanitize";
+import { siteConfig } from "@/lib/seo/config";
 
 export const revalidate = 3600; // ISR revalidation
 
@@ -101,6 +103,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     publishedAt: publishedAtDate.toISOString(),
     updatedAt: updatedAtDate.toISOString(),
     image: post.featuredImage,
+    authorPerson: siteConfig.founders[1],
     wordCount,
     readingTimeMinutes,
     keywords: tags,
@@ -216,10 +219,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </div>
             )}
 
-            {/* Main Content */}
+            {/* Main Content (sanitized) */}
             <article
               className="prose prose-lg dark:prose-invert max-w-none text-foreground/90"
-              dangerouslySetInnerHTML={{ __html: post.content }}
+              dangerouslySetInnerHTML={{ __html: sanitizeBlogHtml(post.content) }}
             />
 
             {/* Editorial Attribution & Authoritative Citations */}
@@ -236,7 +239,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   Editorial Review &amp; Official References
                 </h2>
                 <span className="text-xs text-muted-foreground">
-                  Reviewed by Krishnanuja Renewables Engineering Team
+                  Reviewed by{" "}
+                  <Link href="/about" className="text-primary font-semibold hover:underline">
+                    {siteConfig.founders[1].name} ({siteConfig.founders[1].jobTitle})
+                  </Link>
                 </span>
               </div>
               <ul className="grid sm:grid-cols-2 gap-3 text-xs">

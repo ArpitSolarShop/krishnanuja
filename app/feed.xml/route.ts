@@ -70,7 +70,7 @@ export async function GET() {
       <pubDate>${new Date(siteConfig.contentLastUpdated).toUTCString()}</pubDate>
     </item>
     <item>
-      <title>${escapeXml("141 Service Locations Across 8 Eastern UP Districts — PuVVNL Net Metering")}</title>
+      <title>${escapeXml("143 Service Locations Across 8 Eastern UP Districts — PuVVNL Net Metering")}</title>
       <link>${siteConfig.url}/solar-installation</link>
       <guid isPermaLink="true">${siteConfig.url}/solar-installation</guid>
       <description>${escapeXml("Browse rooftop solar prices, DISCOM net metering details, and free site survey availability across Varanasi, Chandauli, Mirzapur, Jaunpur, Ghazipur, Bhadohi, Mau, and Sonbhadra.")}</description>

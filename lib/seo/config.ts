@@ -175,6 +175,7 @@ export const heroVideos = [
     highlight: "Saves ₹12,000+/Month with Net Metering",
     poster: "/solar-farm.png",
     uploadDate: "2026-11-20",
+    duration: "PT8S",
   },
   {
     src: "/videos/Arpit_Solar_Shop_Installation_Video.mp4",
@@ -186,6 +187,7 @@ export const heroVideos = [
     highlight: "150 km/h Wind Resistance • Zero Roof Leakage",
     poster: "/commercial-solar.png",
     uploadDate: "2026-11-20",
+    duration: "PT8S",
   },
   {
     src: "/videos/Logo_T_Shirt_Video_Enhancement.mp4",
@@ -197,5 +199,6 @@ export const heroVideos = [
     highlight: "UPNEDA & PM Surya Ghar Approved Vendor",
     poster: "/hero-solar.png",
     uploadDate: "2026-11-20",
+    duration: "PT8S",
   },
 ] as const;

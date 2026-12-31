@@ -124,6 +124,7 @@ export default function HeroVideoLoop() {
         ref={videoRef}
         src={activeClip.src}
         poster={activeClip.poster}
+        preload="metadata"
         playsInline
         autoPlay
         muted={isMuted}

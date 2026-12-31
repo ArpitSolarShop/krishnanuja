@@ -82,7 +82,6 @@ const testimonials: Testimonial[] = [
     system: "25 kW Housing Society Common Area Solar",
     text: "Our housing society went solar with Krishnanuja. The common area lighting and lift electricity expenses reduced by over 80%. They helped us claim the full PM Surya Ghar group housing subsidy smoothly.",
     rating: 5,
-    image: "/customer_images/2022-07-12.jpg",
     date: "Verified Housing Society",
   },
 ];

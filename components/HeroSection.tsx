@@ -20,7 +20,7 @@ export default function HeroSection() {
           <div className="space-y-6 lg:space-y-8">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold border border-primary/20">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              #1 Solar Installer in Varanasi • UPNEDA Empaneled
+              Est. 2013 • 25 MW+ Installed • UPNEDA Empaneled
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-foreground tracking-tighter leading-[1.1]">

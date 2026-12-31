@@ -12,7 +12,7 @@ export default function FloatingQuickAssist() {
   );
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3 print:hidden">
+    <div className="fixed bottom-6 right-6 z-50 hidden sm:flex flex-col items-end gap-3 print:hidden">
       {/* Expanded Quick Action Menu */}
       {open && (
         <div className="flex flex-col items-end gap-2.5 animate-in fade-in slide-in-from-bottom-4 duration-200">

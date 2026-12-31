@@ -284,6 +284,7 @@ export function generateArticleSchema({
   updatedAt,
   image,
   author = siteConfig.name,
+  authorPerson,
   wordCount,
   readingTimeMinutes,
   keywords,
@@ -297,6 +298,7 @@ export function generateArticleSchema({
   updatedAt?: string;
   image?: string | null;
   author?: string;
+  authorPerson?: { name: string; jobTitle: string };
   wordCount?: number;
   readingTimeMinutes?: number;
   keywords?: string[];
@@ -333,12 +335,20 @@ export function generateArticleSchema({
       readingTimeMinutes > 0 && { timeRequired: `PT${readingTimeMinutes}M` }),
     ...(keywords && keywords.length > 0 && { keywords: keywords.join(", ") }),
     ...(citations && citations.length > 0 && { citation: citations }),
-    author: {
-      "@type": "Organization",
-      "@id": ORGANIZATION_ID,
-      name: author,
-      url: siteConfig.url,
-    },
+    author: authorPerson
+      ? {
+          "@type": "Person",
+          name: authorPerson.name,
+          jobTitle: authorPerson.jobTitle,
+          url: `${siteConfig.url}/about`,
+          worksFor: { "@id": ORGANIZATION_ID },
+        }
+      : {
+          "@type": "Organization",
+          "@id": ORGANIZATION_ID,
+          name: author,
+          url: siteConfig.url,
+        },
     publisher: {
       "@id": ORGANIZATION_ID,
     },
@@ -539,6 +549,7 @@ export function generateVideoSchema({
   description,
   thumbnailUrl,
   uploadDate,
+  duration,
   contentUrl,
   embedUrl,
 }: {
@@ -546,6 +557,7 @@ export function generateVideoSchema({
   description: string;
   thumbnailUrl: string;
   uploadDate: string;
+  duration?: string;
   contentUrl?: string;
   embedUrl?: string;
 }) {
@@ -565,10 +577,30 @@ export function generateVideoSchema({
     description,
     thumbnailUrl: [fullThumb],
     uploadDate,
+    ...(duration && { duration }),
     ...(fullContent && { contentUrl: fullContent }),
     ...(embedUrl && { embedUrl }),
     publisher: {
       "@id": ORGANIZATION_ID,
     },
+  };
+}
+
+/**
+ * Generates AboutPage schema linked to the global Organization entity and founders.
+ */
+export function generateAboutPageSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": `${siteConfig.url}/about/#webpage`,
+    url: `${siteConfig.url}/about`,
+    name: `About ${siteConfig.legalName} (formerly ${siteConfig.alternateName})`,
+    description: siteConfig.description,
+    inLanguage: "en-IN",
+    dateModified: siteConfig.contentLastUpdated,
+    isPartOf: { "@id": WEBSITE_ID },
+    about: { "@id": ORGANIZATION_ID },
+    mainEntity: { "@id": ORGANIZATION_ID },
   };
 }

@@ -6,6 +6,8 @@ import MarketingLayout from "@/components/layout/MarketingLayout";
 import { createMetadata } from "@/lib/seo/metadata";
 import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 import JsonLd from "@/components/seo/JsonLd";
+import FAQSection from "@/components/FAQSection";
+import { relianceFaqs } from "@/data/faqs";
 import { generateProductSchema } from "@/lib/seo/schema";
 
 export const metadata: Metadata = createMetadata({
@@ -221,6 +223,12 @@ export default function RelianceNewEnergyPage() {
             </Link>
           </div>
         </section>
+
+        <FAQSection
+          items={relianceFaqs}
+          heading="Reliance New Energy FAQs"
+          subheading="HJT technology, authorized partner verification, and installation scope."
+        />
       </main>
     </MarketingLayout>
   );

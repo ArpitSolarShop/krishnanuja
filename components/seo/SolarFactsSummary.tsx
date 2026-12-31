@@ -124,7 +124,7 @@ export default function SolarFactsSummary() {
               </div>
               <div className="flex justify-between gap-3">
                 <dt className="font-semibold text-foreground">DISCOM Region</dt>
-                <dd className="text-right">PuVVNL (8 districts, 141 localities)</dd>
+                <dd className="text-right">PuVVNL (8 districts, 143 localities)</dd>
               </div>
             </dl>
           </article>
@@ -145,7 +145,7 @@ export default function SolarFactsSummary() {
               href="/solar-installation"
               className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline shrink-0"
             >
-              Browse 141 UP Locations <ArrowRight className="w-4 h-4" />
+              Browse 143 UP Locations <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
           <div className="overflow-x-auto">

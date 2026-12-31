@@ -72,7 +72,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     };
   });
 
-  // 2. Programmatic Location SEO routes (141 localities across 8 UP districts)
+  // 2. Programmatic Location SEO routes (143 localities across 8 UP districts)
   const locationRoutes: MetadataRoute.Sitemap = locations.map((location) => ({
     url: `${baseUrl}/solar-installation/${location.slug}`,
     lastModified: stableLastMod,

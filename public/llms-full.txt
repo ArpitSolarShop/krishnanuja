@@ -122,9 +122,10 @@ Only domestic residential grid-connected systems using approved DCR solar panels
 
 ---
 
-## 7. Complete Service Geography (8 Districts, 141 Localities, PuVVNL Region)
+## 7. Complete Service Geography (8 Districts, 143 Localities, PuVVNL Region)
 
 Directory URL: https://krishnanuja.com/solar-installation
+
 ### Bhadohi District (12 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
 - [Bhadohi](https://krishnanuja.com/solar-installation/bhadohi-bhadohi) (PIN 221401)
 - [Gyanpur](https://krishnanuja.com/solar-installation/gyanpur-bhadohi) (PIN 221304)
@@ -154,7 +155,8 @@ Directory URL: https://krishnanuja.com/solar-installation
 - [Kandwa](https://krishnanuja.com/solar-installation/kandwa-chandauli) (PIN 221106)
 - [Dheena](https://krishnanuja.com/solar-installation/dheena-chandauli) (PIN 232108)
 
-### Ghazipur District (7 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+### Ghazipur District (8 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Ghazipur](https://krishnanuja.com/solar-installation/ghazipur) (PIN 233001)
 - [Saidpur](https://krishnanuja.com/solar-installation/saidpur-ghazipur) (PIN 233304)
 - [Aurihar](https://krishnanuja.com/solar-installation/aurihar-ghazipur) (PIN 233221)
 - [Nandganj](https://krishnanuja.com/solar-installation/nandganj-ghazipur) (PIN 233302)
@@ -163,7 +165,8 @@ Directory URL: https://krishnanuja.com/solar-installation
 - [Khanpur](https://krishnanuja.com/solar-installation/khanpur-ghazipur) (PIN 233221)
 - [Bhitari](https://krishnanuja.com/solar-installation/bhitari-ghazipur) (PIN 233304)
 
-### Jaunpur District (10 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+### Jaunpur District (11 localities — DISCOM: PuVVNL, Max UP Residential Subsidy: ₹1,08,000)
+- [Jaunpur](https://krishnanuja.com/solar-installation/jaunpur) (PIN 222001)
 - [Mariahu](https://krishnanuja.com/solar-installation/mariahu-jaunpur) (PIN 222161)
 - [Kerakat](https://krishnanuja.com/solar-installation/kerakat-jaunpur) (PIN 222142)
 - [Machhlishahr](https://krishnanuja.com/solar-installation/machhlishahr-jaunpur) (PIN 222143)
@@ -339,14 +342,20 @@ Minimal maintenance is required—typically cleaning panel glass 1–2 times per
 
 ### Site URLs
 - Home: https://krishnanuja.com/
+- About & Leadership: https://krishnanuja.com/about
+- PM Surya Ghar UP Subsidy Guide (2026): https://krishnanuja.com/pm-surya-ghar-subsidy-uttar-pradesh
 - Products Hub: https://krishnanuja.com/products
 - Tata Power Solar: https://krishnanuja.com/products/tata-solar
+- Waaree Energies: https://krishnanuja.com/products/waaree-solar
 - Reliance New Energy: https://krishnanuja.com/products/reliance-new-energy
 - Hybrid Systems: https://krishnanuja.com/products/hybrid-systems
-- Service Locations Directory: https://krishnanuja.com/solar-installation
+- Shakti Solar Pumps: https://krishnanuja.com/products/shakti-solar
+- Solar Atta Chakki & VFD Drives: https://krishnanuja.com/products/solar-atta-chakki
+- Service Locations Directory (143 UP Localities): https://krishnanuja.com/solar-installation
 - Varanasi Page: https://krishnanuja.com/solar-installation/varanasi
 - Interactive System Builder: https://krishnanuja.com/build-your-system
 - Blog / Guides: https://krishnanuja.com/blog
+- RSS Feed: https://krishnanuja.com/feed.xml
 - Contact: https://krishnanuja.com/contact
 - XML Sitemap: https://krishnanuja.com/sitemap.xml
 

@@ -32,7 +32,7 @@ export default function AboutSection() {
                 </Link>{" "}
                 or explore our{" "}
                 <Link href="/solar-installation" className="text-primary font-semibold hover:underline">
-                  141 Eastern UP service locations
+                  143 Eastern UP service locations
                 </Link>
                 .
               </p>
@@ -61,7 +61,7 @@ export default function AboutSection() {
                 href="/solar-installation"
                 className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
               >
-                Explore 141 UP Service Locations <ArrowRight className="w-4 h-4" />
+                Explore 143 UP Service Locations <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 href="/build-your-system"

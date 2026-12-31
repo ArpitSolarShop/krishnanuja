@@ -114,3 +114,140 @@ export function buildLocationFaqs(loc: LocationFaqInput): FAQItem[] {
     faqs[7],
   ];
 }
+
+export const tataFaqs: FAQItem[] = [
+  {
+    question: "What is the price range of Tata Power Solar rooftop systems in Varanasi & UP?",
+    answer:
+      "Indicative pre-subsidy prices for Tata Power Solar 560 Wp Mono PERC on-grid systems range from approximately ₹1,30,000 (2.24 kWp, 1-phase) to ₹5,10,000 (10.08 kWp, 3-phase). Eligible domestic residential buyers in Uttar Pradesh can deduct up to ₹1,08,000 via PM Surya Ghar + UPNEDA DBT subsidies.",
+  },
+  {
+    question: "Do Tata Power Solar panels qualify for PM Surya Ghar subsidy?",
+    answer:
+      "Yes, when DCR (Domestic Content Requirement) Tata Power Solar modules are installed by a UPNEDA-empaneled vendor under a domestic residential grid-connected electricity account and registered via pmsuryaghar.gov.in.",
+  },
+  {
+    question: "What warranty comes with Tata Power Solar installations?",
+    answer:
+      "Tata Power Solar PV modules carry a 25-year linear performance warranty, and string inverters carry standard manufacturer warranties (typically 5–10 years depending on model), backed by Krishnanuja Renewables local after-sales service in Varanasi and Eastern UP.",
+  },
+];
+
+export const waareeFaqs: FAQItem[] = [
+  {
+    question: "What is the price range of Waaree TOPCon solar systems in UP?",
+    answer:
+      "Indicative pre-subsidy package prices for 580 Wp / 600 Wp TOPCon on-grid systems (Waaree / Adani / Premier) range from approximately ₹1,35,000 (2.32 kWp) to ₹5,15,000 (10.44 kWp), before PM Surya Ghar + UP State subsidies up to ₹1,08,000.",
+  },
+  {
+    question: "Why choose TOPCon or Bifacial solar panels from Waaree Energies?",
+    answer:
+      "TOPCon and bifacial modules capture higher efficiency per square foot, perform better in high North Indian summer temperatures, and generate extra rear-side yield on elevated light-colored concrete rooftops.",
+  },
+  {
+    question: "Are Waaree DCR modules eligible for ₹1,08,000 subsidy in Uttar Pradesh?",
+    answer:
+      "Yes. Domestic residential consumers installing Waaree DCR-compliant modules through a UPNEDA-empaneled vendor qualify for Central PM Surya Ghar (up to ₹78,000) plus UP State UPNEDA (up to ₹30,000) subsidies.",
+  },
+];
+
+export const relianceFaqs: FAQItem[] = [
+  {
+    question: "What technology do Reliance New Energy / REC Group solar panels use?",
+    answer:
+      "Reliance New Energy integrates advanced heterojunction (HJT) solar technology through REC Group, known for ultra-low thermal degradation, strong low-light performance, and long service life suited to Indian rooftop climates.",
+  },
+  {
+    question: "Is Krishnanuja Renewables an authorized channel partner for Reliance New Energy?",
+    answer:
+      "Yes. Krishnanuja Renewables (formerly Arpit Solar Shop) holds an official Authorized Channel Partner certificate from Reliance New Energy Solar Ltd., inspectable directly on our website.",
+  },
+  {
+    question: "Can Reliance solar panels be used for both homes and factories?",
+    answer:
+      "Yes. Reliance New Energy solutions can be engineered for residential rooftops as well as high-capacity commercial and industrial solar EPC plants across Varanasi and Eastern Uttar Pradesh.",
+  },
+];
+
+export const hybridFaqs: FAQItem[] = [
+  {
+    question: "How much does a hybrid solar system with lithium battery cost?",
+    answer:
+      "Indicative pre-subsidy DCR TOPCon hybrid packages (2.32 kWp–5.22 kWp) range from approximately ₹2,21,500 to ₹3,60,000 with lithium-ion batteries (or ₹1,91,500 to ₹3,25,000 without battery), before eligible residential subsidies.",
+  },
+  {
+    question: "Does a hybrid solar system work during power cuts?",
+    answer:
+      "Yes. Unlike standard on-grid systems that shut down when the grid goes out, hybrid solar systems automatically switch to battery backup in milliseconds to keep essential loads running 24/7 while still exporting excess solar power via net metering.",
+  },
+  {
+    question: "What battery type is best for hybrid solar in Uttar Pradesh?",
+    answer:
+      "Lithium Iron Phosphate (LiFePO4) batteries offer compact size, faster charging, deeper usable discharge, longer cycle life, and lower maintenance compared to traditional tubular lead-acid batteries.",
+  },
+];
+
+export const shaktiFaqs: FAQItem[] = [
+  {
+    question: "Is Krishnanuja Renewables an authorized Shakti Solar partner?",
+    answer:
+      "Yes. We hold an official Authorized Channel Partner & Dealership certificate from Shakti Pumps (India) Ltd. for solar pumping systems, VFD drives, and solar irrigation solutions.",
+  },
+  {
+    question: "What types of Shakti solar pumps do you install?",
+    answer:
+      "We supply and install solar submersible and surface water pumps engineered for agricultural irrigation, rural water supply, and farm applications, eliminating recurring diesel fuel and generator expenses.",
+  },
+  {
+    question: "Do solar pumps work without grid electricity?",
+    answer:
+      "Yes. Shakti solar pumping systems run directly off solar PV modules through a solar VFD controller during daylight hours, ideal for farms and fields with unreliable grid power.",
+  },
+];
+
+export const attaChakkiFaqs: FAQItem[] = [
+  {
+    question: "What is a solar atta chakki (flour mill) setup?",
+    answer:
+      "A solar atta chakki connects high-efficiency solar PV modules through a dedicated solar VFD drive controller directly to an electric flour mill motor (5 HP to 25 HP), running the chakki on sunlight without diesel or heavy commercial electricity bills.",
+  },
+  {
+    question: "How many solar panels are needed for a 10 HP or 25 HP atta chakki?",
+    answer:
+      "Sizing depends on motor HP, grinding load, and operating hours. As a reference from our VFD/Drive configuration, a 25 HP VFD drive package typically pairs with around 48 modules of 600 Wp (~28.8 kWp DC). Contact us for exact sizing based on your chakki HP and phase.",
+  },
+  {
+    question: "Can a solar atta chakki also run a water pump or oil expeller?",
+    answer:
+      "Yes. Properly sized solar VFD drives can run compatible AC motors such as atta chakkis, expellers, or submersible pumps via changeover switching during daytime sunlight hours.",
+  },
+  {
+    question: "Does a solar atta chakki qualify for PM Surya Ghar residential subsidy?",
+    answer:
+      "No. PM Surya Ghar residential subsidies apply strictly to domestic household rooftop connections. Commercial flour mills and farms may evaluate agricultural/rural schemes such as PM-KUSUM when applicable portals are open, plus accelerated depreciation benefits where eligible.",
+  },
+];
+
+export const subsidyGuideFaqs: FAQItem[] = [
+  {
+    question: "Who is eligible for the ₹1,08,000 solar subsidy in Uttar Pradesh?",
+    answer:
+      "Residential homeowners in Uttar Pradesh with an active domestic electricity connection (e.g., PuVVNL, MVVNL, DVVNL, PVVNL, KESCO) who install a grid-connected on-grid/hybrid system using DCR solar panels through a UPNEDA-empaneled vendor and apply via pmsuryaghar.gov.in.",
+  },
+  {
+    question: "How is the ₹1,08,000 UP subsidy calculated for 1 kW, 2 kW, and 3 kW+?",
+    answer:
+      "1 kW: ₹30,000 Central + ₹15,000 UP State = ₹45,000. 2 kW: ₹60,000 Central + ₹30,000 UP State = ₹90,000. 3 kW and above: ₹78,000 Central (capped) + ₹30,000 UP State (capped) = ₹1,08,000 maximum combined DBT subsidy.",
+  },
+  {
+    question: "What documents are required to apply for PM Surya Ghar in UP?",
+    answer:
+      "Typically you need a recent electricity bill (domestic connection), Aadhaar card, bank account passbook or cancelled cheque (for DBT credit), passport-size photograph, and roof ownership proof.",
+  },
+  {
+    question: "Are commercial shops, hospitals, or factories eligible for PM Surya Ghar?",
+    answer:
+      "No. PM Surya Ghar: Muft Bijli Yojana residential subsidies apply only to domestic households (and eligible group housing society common loads under separate portal rules). Commercial and industrial users benefit from lower daytime tariffs and applicable tax depreciation.",
+  },
+];
+

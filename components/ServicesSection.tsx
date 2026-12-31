@@ -45,8 +45,8 @@ const services = [
     title: "Agricultural Pumps & Atta Chakki",
     description: "Shakti solar pumps and heavy-duty solar atta chakki (flour mill) solutions eliminating recurring diesel costs.",
     image: "/solar-farm.png",
-    href: "/#solar-guide",
-    cta: "Compare solar options",
+    href: "/products/solar-atta-chakki",
+    cta: "Explore atta chakki & pumps",
   },
   {
     icon: Droplets,

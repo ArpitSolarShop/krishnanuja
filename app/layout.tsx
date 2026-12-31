@@ -3,7 +3,6 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/seo/config";
 import { primaryKeywords } from "@/lib/seo/keywords";
-import FloatingChatButton from "@/components/FloatingChatButton";
 import MobileFloatingQuoteButton from "@/components/MobileFloatingQuoteButton";
 import GlobalSchema from "@/components/seo/GlobalSchema";
 import Analytics from "@/components/Analytics";
@@ -105,7 +104,6 @@ export default function RootLayout({
         <GlobalSchema />
         <Analytics />
         {children}
-        <FloatingChatButton />
         <MobileFloatingQuoteButton />
       </body>
     </html>

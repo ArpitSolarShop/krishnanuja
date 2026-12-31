@@ -24,13 +24,19 @@ Full Context for LLMs: https://krishnanuja.com/llms-full.txt
 
 ## Core Pages
 - [Home](https://krishnanuja.com/): Overview, subsidy calculator, video installation tours, hardware overview, partner certificates, FAQs, and quote form.
-- [Solar Products & Brands](https://krishnanuja.com/products): Tier-1 panels, inverters, and hybrid battery solutions.
-- [Tata Power Solar Solutions](https://krishnanuja.com/products/tata-solar): Mono PERC modules, string inverters, and rooftop EPC packages.
+- [About & Leadership](https://krishnanuja.com/about): Arpit Solar Shop (2013) to Krishnanuja Renewables Pvt. Ltd. heritage, directors Rahul & Ratnesh Mishra, GSTIN, CIN, and certificates.
+- [PM Surya Ghar UP Subsidy Guide (2026)](https://krishnanuja.com/pm-surya-ghar-subsidy-uttar-pradesh): ₹1,08,000 slab table, eligibility, documents, 5-step application, and Hindi quick summary.
+- [Solar Products & Brands](https://krishnanuja.com/products): Tier-1 panels, inverters, hybrid batteries, solar pumps, and VFD setups.
+- [Tata Power Solar Solutions](https://krishnanuja.com/products/tata-solar): 560 Wp Mono PERC modules, string inverters, and rooftop packages (₹1,30,000–₹5,10,000 pre-subsidy).
+- [Waaree Energies Solar Panels](https://krishnanuja.com/products/waaree-solar): 580/600 Wp TOPCon & bifacial packages (₹1,35,000–₹5,15,000 pre-subsidy).
 - [Reliance New Energy Solar](https://krishnanuja.com/products/reliance-new-energy): Next-generation heterojunction (HJT) solar solutions.
-- [Hybrid Solar Systems](https://krishnanuja.com/products/hybrid-systems): 24/7 solar + LiFePO4/tubular battery backup with net metering.
-- [Service Locations Directory (141 Localities)](https://krishnanuja.com/solar-installation): Varanasi, Chandauli, Mirzapur, Jaunpur, Ghazipur, Bhadohi, Mau, and Sonbhadra (PuVVNL DISCOM).
+- [Hybrid Solar Systems](https://krishnanuja.com/products/hybrid-systems): 24/7 solar + LiFePO4 battery backup with net metering (₹1,91,500–₹3,60,000 pre-subsidy).
+- [Shakti Solar Pumps & Systems](https://krishnanuja.com/products/shakti-solar): Authorized Shakti Pumps dealership for irrigation pumps, Sunshakti inverters & PV modules.
+- [Solar Atta Chakki & VFD Drives](https://krishnanuja.com/products/solar-atta-chakki): Heavy-duty solar flour mill & expeller setups (5 HP–25 HP reference).
+- [Service Locations Directory (143 Localities)](https://krishnanuja.com/solar-installation): Varanasi, Chandauli, Mirzapur, Jaunpur, Ghazipur, Bhadohi, Mau, and Sonbhadra (PuVVNL DISCOM).
 - [Interactive System Builder](https://krishnanuja.com/build-your-system): Custom drag-and-drop sizing, cost, GST, and subsidy estimator.
 - [Solar Insights & Blog](https://krishnanuja.com/blog): Guides on subsidies, net metering, pricing, and solar maintenance.
+- [RSS Feed](https://krishnanuja.com/feed.xml): Latest blog posts and subsidy guide updates.
 - [Contact](https://krishnanuja.com/contact): Free site survey and consultation requests.
 
 ## Residential PM Surya Ghar + UP State Subsidy Breakdown (Verified)

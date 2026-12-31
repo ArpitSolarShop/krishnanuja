@@ -46,7 +46,7 @@ const PRODUCTS = [
   {
     brand: "Waaree Energies",
     logo: "/Waree.webp",
-    slug: "/#get-quote",
+    slug: "/products/waaree-solar",
     description:
       "India's largest solar panel manufacturer. Known for cutting-edge technology and robust panels suited for diverse Indian climates.",
     features: [
@@ -87,6 +87,36 @@ const PRODUCTS = [
     ],
     image: "/Hybrid.webp",
     tags: ["24/7 Backup", "Battery Storage"],
+  },
+  {
+    brand: "Shakti Solar Pumps & Systems",
+    logo: "/Shakti Solar.webp",
+    slug: "/products/shakti-solar",
+    description:
+      "Authorized dealership for Shakti Pumps (India) Ltd. covering solar submersible & surface irrigation pumps, Sunshakti inverters, and PV modules.",
+    features: [
+      "Official Shakti Pumps Authorized Dealership",
+      "Solar Submersible & Surface Water Pumps",
+      "Sunshakti Grid-Tied Inverters & Mounting Structures",
+      "Eliminates Recurring Diesel Fuel Costs for Farms",
+    ],
+    image: "/assets/shakti-solar/Group-1707478384-7-scaled.png.webp",
+    tags: ["Authorized Partner", "Agriculture"],
+  },
+  {
+    brand: "Solar Atta Chakki & VFD Drives",
+    logo: "/Integrated.webp",
+    slug: "/products/solar-atta-chakki",
+    description:
+      "Heavy-duty solar VFD drive packages built to run flour mills (atta chakki), expellers, and commercial farm motors directly on sunlight.",
+    features: [
+      "Customized 5 HP to 25 HP Solar VFD Drive Sizing",
+      "600 Wp NDCR High-Output PV Module Arrays",
+      "Changeover Support for Pumps & Oil Expellers",
+      "25-Year Linear Module Performance Warranty",
+    ],
+    image: "/solar-farm.png",
+    tags: ["Flour Mill Solar", "Zero Diesel"],
   },
 ];
 

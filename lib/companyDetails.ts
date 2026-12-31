@@ -23,7 +23,7 @@ export const companies = [
         },
         // Logo
         logo: "/logo.png",
-        signature: "/signature.png",
+        signature: "/signature.webp",
         // Authorized Signatory
         authorizedSignatory: "Ratnesh Mishra",
     },
@@ -50,8 +50,8 @@ export const companies = [
             upiId: "9044555572@okbizaxis", // Optional fallback
         },
         // Logo
-        logo: "/krishnanuja.png",
-        signature: "/Rahul_Sign.png",
+        logo: "/logo-short.png",
+        signature: "/signature.webp",
         // Authorized Signatory
         authorizedSignatory: "Rahul Mishra",
     }

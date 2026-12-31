@@ -45,8 +45,8 @@ const DISTRICT_HUB_PREFERENCES: Record<string, string> = {
   Varanasi: "varanasi",
   Chandauli: "chandauli-chandauli",
   Mirzapur: "mirzapur-city-mirzapur",
-  Jaunpur: "mariahu-jaunpur",
-  Ghazipur: "saidpur-ghazipur",
+  Jaunpur: "jaunpur",
+  Ghazipur: "ghazipur",
   Bhadohi: "bhadohi-bhadohi",
   Mau: "mau",
   Sonbhadra: "robertsganj-sonbhadra",
@@ -63,7 +63,7 @@ function getDistrictHub(district: string): LocationData {
 
 /**
  * Rotating sibling window within the same district ensures every single one of
- * the 141 localities receives strong inbound internal links (no orphan pages).
+ * the 143 localities receives strong inbound internal links (no orphan pages).
  */
 function getNearbyLocalities(current: LocationData, maxCount = 16): LocationData[] {
   const sameDistrict = locations.filter((l) => l.city === current.city);
@@ -337,19 +337,23 @@ export default async function LocationPage({ params }: Props) {
                 </QuickSiteVisitForm>
               </div>
 
-              {/* Landmarks & Key Areas */}
-              {location.landmarks && (
+              {/* Landmarks & Postal Areas */}
+              {(location.landmarks || location.key_areas) && (
                 <div className="bg-secondary/30 rounded-3xl p-8 mb-8">
                   <h3 className="font-bold text-2xl mb-4 flex items-center gap-2 text-foreground">
                     <MapPin className="w-6 h-6 text-primary" />
-                    Major Landmarks Near You
+                    {location.landmarks ? "Major Landmarks & Nearby Areas" : `Nearby Areas in PIN ${location.pincode}`}
                   </h3>
-                  <p className="text-muted-foreground text-lg mb-4">
-                    We provide solar installation services near {location.landmarks}.
-                  </p>
+                  {location.landmarks && (
+                    <p className="text-muted-foreground text-lg mb-4">
+                      We provide solar installation services near {location.landmarks}.
+                    </p>
+                  )}
                   {location.key_areas && (
                     <>
-                      <h4 className="font-semibold text-lg text-foreground mb-2">Key Areas Covered:</h4>
+                      <h4 className="font-semibold text-lg text-foreground mb-2">
+                        Postal &amp; Local Areas Covered:
+                      </h4>
                       <p className="text-muted-foreground leading-relaxed">
                         {location.key_areas}
                       </p>
@@ -467,13 +471,15 @@ export default async function LocationPage({ params }: Props) {
               </p>
             </div>
 
-            {/* Topical Cross-Links to Product Pillars */}
-            <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {/* Topical Cross-Links to Product & Subsidy Pillars */}
+            <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
+                { title: "UP Subsidy Guide (₹1,08,000)", desc: "Eligibility, Documents & Steps", href: "/pm-surya-ghar-subsidy-uttar-pradesh" },
+                { title: "Solar Atta Chakki & VFD", desc: "5 HP–25 HP Flour Mill Setups", href: "/products/solar-atta-chakki" },
+                { title: "Shakti Solar Pumps", desc: "Authorized Irrigation Solutions", href: "/products/shakti-solar" },
                 { title: "Tata Power Solar", desc: "560 Wp Mono PERC On-Grid", href: "/products/tata-solar" },
-                { title: "Reliance New Energy", desc: "Next-gen HJT Solar Modules", href: "/products/reliance-new-energy" },
+                { title: "Waaree Energies", desc: "580/600 Wp TOPCon & Bifacial", href: "/products/waaree-solar" },
                 { title: "Hybrid Solar Systems", desc: "24/7 LiFePO4 Battery Backup", href: "/products/hybrid-systems" },
-                { title: "System Builder Tool", desc: "Estimate kW, GST & Subsidy", href: "/build-your-system" },
               ].map((card) => (
                 <Link
                   key={card.href}

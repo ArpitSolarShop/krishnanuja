@@ -7,6 +7,8 @@ import MarketingLayout from "@/components/layout/MarketingLayout";
 import { createMetadata } from "@/lib/seo/metadata";
 import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 import JsonLd from "@/components/seo/JsonLd";
+import FAQSection from "@/components/FAQSection";
+import { tataFaqs } from "@/data/faqs";
 import { generateProductSchema } from "@/lib/seo/schema";
 
 export const metadata: Metadata = createMetadata({
@@ -176,6 +178,12 @@ export default function TataSolarPage() {
             </div>
           </div>
         </section>
+
+        <FAQSection
+          items={tataFaqs}
+          heading="Tata Power Solar FAQs"
+          subheading="Pricing, DCR subsidy eligibility, and warranty coverage in Uttar Pradesh."
+        />
       </main>
     </MarketingLayout>
   );

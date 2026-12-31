@@ -110,7 +110,7 @@ export default function Footer() {
       {/* Back to top */}
       <Link
         href="/#home"
-        className="fixed bottom-24 right-7.5 z-40 w-11 h-11 rounded-full bg-background/90 backdrop-blur-md border border-border/80 text-muted-foreground flex items-center justify-center hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all shadow-md group"
+        className="fixed bottom-24 right-7.5 z-40 hidden sm:flex w-11 h-11 rounded-full bg-background/90 backdrop-blur-md border border-border/80 text-muted-foreground items-center justify-center hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all shadow-md group"
         aria-label="Back to top"
       >
         <ArrowUp className="w-4 h-4 group-hover:-translate-y-0.5 transition-transform" />

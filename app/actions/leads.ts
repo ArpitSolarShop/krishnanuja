@@ -3,6 +3,7 @@
 import { prisma } from "@/lib/prisma";
 import { Resend } from "resend";
 import { pushLeadToNeodove } from "@/lib/server/services/neodove";
+import { escapeHtml } from "@/lib/server/sanitize";
 
 export async function submitHeroLead(formData: {
   id?: string;
@@ -43,7 +44,7 @@ export async function submitHeroLead(formData: {
         from: "Krishnanuja Alerts <onboarding@resend.dev>",
         to: process.env.ADMIN_EMAIL,
         subject: `New Lead: ${formData.name}`,
-        html: `<p><strong>Name:</strong> ${formData.name}</p><p><strong>Phone:</strong> ${formData.phone}</p><p><strong>Bill:</strong> ${formData.bill}</p><p><strong>Address:</strong> ${formData.address}</p><p><strong>Timeline:</strong> ${formData.timeline}</p>`,
+        html: `<p><strong>Name:</strong> ${escapeHtml(formData.name)}</p><p><strong>Phone:</strong> ${escapeHtml(formData.phone)}</p><p><strong>Bill:</strong> ${escapeHtml(formData.bill)}</p><p><strong>Address:</strong> ${escapeHtml(formData.address)}</p><p><strong>Timeline:</strong> ${escapeHtml(formData.timeline)}</p>`,
       });
     }
 
@@ -84,7 +85,7 @@ export async function submitSiteVisit(formData: {
         from: "Krishnanuja Alerts <onboarding@resend.dev>",
         to: process.env.ADMIN_EMAIL,
         subject: `New Site Visit Request: ${formData.name}`,
-        html: `<p><strong>Name:</strong> ${formData.name}</p><p><strong>Phone:</strong> ${formData.phone}</p><p><strong>Location:</strong> ${formData.location}</p>`,
+        html: `<p><strong>Name:</strong> ${escapeHtml(formData.name)}</p><p><strong>Phone:</strong> ${escapeHtml(formData.phone)}</p><p><strong>Location:</strong> ${escapeHtml(formData.location)}</p>`,
       });
     }
 

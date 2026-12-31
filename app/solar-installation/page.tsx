@@ -22,17 +22,17 @@ const DISTRICT_HUB_PREFERENCES: Record<string, string> = {
   Varanasi: "varanasi",
   Chandauli: "chandauli-chandauli",
   Mirzapur: "mirzapur-city-mirzapur",
-  Jaunpur: "mariahu-jaunpur",
-  Ghazipur: "saidpur-ghazipur",
+  Jaunpur: "jaunpur",
+  Ghazipur: "ghazipur",
   Bhadohi: "bhadohi-bhadohi",
   Mau: "mau",
   Sonbhadra: "robertsganj-sonbhadra",
 };
 
 export const metadata: Metadata = createMetadata({
-  title: "Solar Installation in 141 UP Locations | Varanasi, Chandauli, Mirzapur & More",
+  title: `Solar Installation in ${locations.length} UP Locations | Varanasi, Chandauli, Mirzapur & More`,
   description:
-    "Explore rooftop solar panel installation across 141 localities in 8 Eastern UP districts (Varanasi, Chandauli, Mirzapur, Jaunpur, Ghazipur, Bhadohi, Mau, Sonbhadra). Compare PuVVNL net metering and subsidies up to ₹1,08,000.",
+    `Explore rooftop solar panel installation across ${locations.length} localities in 8 Eastern UP districts (Varanasi, Chandauli, Mirzapur, Jaunpur, Ghazipur, Bhadohi, Mau, Sonbhadra). Compare PuVVNL net metering and subsidies up to ₹1,08,000.`,
   path: "/solar-installation",
   keywords: [
     "solar installation Uttar Pradesh",
@@ -86,7 +86,7 @@ export default function SolarInstallationDirectoryPage() {
     "@id": `${siteConfig.url}/solar-installation/#webpage`,
     name: "Krishnanuja Solar Installation Service Locations in Eastern Uttar Pradesh",
     description:
-      "Complete directory of 141 rooftop solar installation localities across 8 Eastern UP districts (Varanasi, Chandauli, Mirzapur, Jaunpur, Ghazipur, Bhadohi, Mau, Sonbhadra).",
+      `Complete directory of ${locations.length} rooftop solar installation localities across 8 Eastern UP districts (Varanasi, Chandauli, Mirzapur, Jaunpur, Ghazipur, Bhadohi, Mau, Sonbhadra).`,
     url: `${siteConfig.url}/solar-installation`,
     inLanguage: "en-IN",
     dateModified: siteConfig.contentLastUpdated,

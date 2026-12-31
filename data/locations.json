@@ -42,6 +42,46 @@
     ]
   },
   {
+    "slug": "ghazipur",
+    "name": "Ghazipur",
+    "type": "Town",
+    "city": "Ghazipur",
+    "state": "Uttar Pradesh",
+    "pincode": "233001",
+    "discom": "PuVVNL",
+    "subsidy": "108000",
+    "landmarks": "",
+    "key_areas": "",
+    "keywords": [
+      "Solar Panel Installation Ghazipur",
+      "Solar Panel Price in Ghazipur",
+      "PM Surya Ghar Yojana Ghazipur",
+      "Best Solar Company in Ghazipur",
+      "Solar Atta Chakki Ghazipur",
+      "Solar Water Pump Ghazipur"
+    ]
+  },
+  {
+    "slug": "jaunpur",
+    "name": "Jaunpur",
+    "type": "Town",
+    "city": "Jaunpur",
+    "state": "Uttar Pradesh",
+    "pincode": "222001",
+    "discom": "PuVVNL",
+    "subsidy": "108000",
+    "landmarks": "",
+    "key_areas": "",
+    "keywords": [
+      "Solar Panel Installation Jaunpur",
+      "Solar Panel Price in Jaunpur",
+      "PM Surya Ghar Yojana Jaunpur",
+      "Best Solar Company in Jaunpur",
+      "Solar Atta Chakki Jaunpur",
+      "Solar Water Pump Jaunpur"
+    ]
+  },
+  {
     "slug": "mau",
     "name": "Mau",
     "type": "Town",
@@ -59,7 +99,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221002",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Ardely Bazar, Clark Hotel, Drmo, Jawahar Nagar Varanasi, Kashi Vidhya Pith, Khajuri Varanasi, Lahartara, Pisnaharia"
   },
   {
     "slug": "bhu-varanasi",
@@ -69,7 +110,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221005",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Assi, Bhagwanpur, Bhu H, Durgakund, Hindu Vishwa Vidhyalaya, Hyderabad Colony, Lanka Varanasi, Malviya Nagar Varanasi"
   },
   {
     "slug": "lanka-varanasi",
@@ -79,7 +121,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221005",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Assi, Bhagwanpur, Bhu H, Durgakund, Hindu Vishwa Vidhyalaya, Hyderabad Colony, Lanka Varanasi, Malviya Nagar Varanasi"
   },
   {
     "slug": "sarnath-varanasi",
@@ -89,7 +132,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221007",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Aktha, Ashapur, Konia, Lamahi, Pahariya Mandi, Rasoolgarh, Sathwa, Sultanpur"
   },
   {
     "slug": "ramnagar-varanasi",
@@ -99,7 +143,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221008",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Kateshar, Ram Nagar Pac, Ramnagar Varanasi"
   },
   {
     "slug": "shivpur-varanasi",
@@ -109,7 +154,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221003",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Chamaon, Christ Nagar, Pisaur, Sarsawan, Vsi Shivpur"
   },
   {
     "slug": "cholapur-varanasi",
@@ -119,7 +165,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221101",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Ajgara, Amarpatti, Babiaon, Bathauli, Bela, Bhadawan, Chaubepurkhurd, Danganj Bazar"
   },
   {
     "slug": "babatpur-varanasi",
@@ -129,7 +176,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221006",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Babatpur Ad, Kaithauli, Pure Raghunathpur"
   },
   {
     "slug": "rajatalab-varanasi",
@@ -139,7 +187,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221311",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Babhaniaon, Birbhanpur, Kashipur, Mahgaon, Mehandiganj, Rajatalab SO"
   },
   {
     "slug": "sewapuri-varanasi",
@@ -149,7 +198,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221403",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Banakat, Barki, Bhikhampur, Bhitkuri, Kalikabara, Kapsethi, Raghupur, Ramdih"
   },
   {
     "slug": "lohta-varanasi",
@@ -159,7 +209,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221107",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Banakat Newada, Koruta Bazar, Mangalpur"
   },
   {
     "slug": "chaubeypur-varanasi",
@@ -169,7 +220,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221104",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Amauli, Ambba, Barthara Khurd, Chhitauni, Dhaurahara Varana B.O, Gobraha, Hariadih, Jalhupur"
   },
   {
     "slug": "mughalsarai-chandauli",
@@ -459,7 +511,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221007",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Aktha, Konia, Lamahi, Pahariya Mandi, Rasoolgarh, Sarnath, Sathwa, Sultanpur"
   },
   {
     "slug": "paraov-varanasi",
@@ -479,7 +532,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221202",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bhopapur, Jagdishpur, Murdaha Bazar, Nahiyan, Odar, Puarikalan, Rajpur, Ramaipatti"
   },
   {
     "slug": "mirzamurad-varanasi",
@@ -489,7 +543,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221307",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Benipur Kundariya, Domaila, Gorai, Kardhana, Khochawan, Mankaiya, Thathara"
   },
   {
     "slug": "kapsethi-varanasi",
@@ -499,7 +554,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221403",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Banakat, Barki, Bhikhampur, Bhitkuri, Kalikabara, Raghupur, Ramdih, Sakalpur"
   },
   {
     "slug": "manduadih-varanasi",
@@ -509,7 +565,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221010",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Aurangabad, Belpco, Bhelupura, Gdk, H P S, Kamachha, Khojwa Bazar, Luxa"
   },
   {
     "slug": "dlw-varanasi",
@@ -519,7 +576,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221004",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "D.L.W., West Colony"
   },
   {
     "slug": "chiraigaon-varanasi",
@@ -529,7 +587,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221112",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Barain, Bariyasanpur, Kamauli, Saraimohana, Shankerpur, Umrahan"
   },
   {
     "slug": "rohaniya-varanasi",
@@ -539,7 +598,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221108",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bhulanpur Pac, Rohana"
   },
   {
     "slug": "harahua-varanasi",
@@ -549,7 +609,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221105",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Birapatti, Ghamahapur, Harhua, Jamalpur, Kajisarai, Kotwa Koraut"
   },
   {
     "slug": "pindra-varanasi",
@@ -559,7 +620,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221206",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Belwan, Jhanjhaur, Kanakpur, Karkhiaon, Khalispur, Parsara, Phoolpur, Pindarai"
   },
   {
     "slug": "phoolpur-varanasi",
@@ -569,7 +631,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221204",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Baragaon, Basani, Chiurapur, Deochandpur, Kaniyar, Khataura, Kuar, Kundi"
   },
   {
     "slug": "sindhora-varanasi",
@@ -579,7 +642,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221208",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Garkhara, Garthama, Hiramanpur, Katuna, Palahipatti, Rupchandpur, Sehamalpur"
   },
   {
     "slug": "kathiraon-varanasi",
@@ -589,7 +653,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221207",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Barahi Newada, Dabethuwa, Nayepur Chaumuhani, Tari, Thaney Rampur"
   },
   {
     "slug": "rameshwar-varanasi",
@@ -599,7 +664,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221405",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Basantpur, Daipur, Hariharpur, Hathi Bazar, Jansa Bazar, Khewali, Raisipur, Rameswar"
   },
   {
     "slug": "jakhini-varanasi",
@@ -609,7 +675,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221305",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Dhandhorpur, Jayapur, Marui, Paniyara, Shahanshahpur"
   },
   {
     "slug": "ddu-nagar-chandauli",
@@ -899,7 +966,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "ayar-varanasi",
@@ -909,7 +977,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "bangali-tola-varanasi",
@@ -919,7 +988,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "basani-bazaar-varanasi",
@@ -929,7 +999,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "bazardiha-varanasi",
@@ -939,7 +1010,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "bhagwanpur-varanasi",
@@ -949,7 +1021,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "bhelupur-varanasi",
@@ -959,7 +1032,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "bhelupura-varanasi",
@@ -969,7 +1043,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "bhikhampur-varanasi",
@@ -979,7 +1054,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "bhulanpur-psc-varanasi",
@@ -989,7 +1065,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "birapatti-varanasi",
@@ -999,7 +1076,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "chandpur-industrial-estate-varanasi",
@@ -1009,7 +1087,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "chetganj-varanasi",
@@ -1019,7 +1098,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Daranagar Varanasi, Dasaswmedh, Gaighat, Garhwasi Tola / Garwasi Toal"
   },
   {
     "slug": "dafi-varanasi",
@@ -1029,7 +1109,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "daranagar-varanasi",
@@ -1039,7 +1120,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "dashaswmedh-road-varanasi",
@@ -1049,7 +1131,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "dheerendra-mahila-maha-vidyalaya-varanasi",
@@ -1059,7 +1142,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "durgakund-varanasi",
@@ -1069,7 +1153,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "gai-ghat-varanasi",
@@ -1079,7 +1164,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "hanumaan-ghat-varanasi",
@@ -1089,7 +1175,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "harhua-varanasi",
@@ -1099,7 +1186,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "ishwargangi-pokhra-varanasi",
@@ -1109,7 +1197,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "jaitpura-varanasi",
@@ -1119,7 +1208,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "jansa-bazar-varanasi",
@@ -1129,7 +1219,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "kamachha-road-varanasi",
@@ -1139,7 +1230,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "kandawa-chauraha-varanasi",
@@ -1149,7 +1241,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "kedar-ghat-varanasi",
@@ -1159,7 +1252,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "khajuri-road-varanasi",
@@ -1169,7 +1263,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "lahartara-varanasi",
@@ -1179,7 +1274,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "luxa-road-varanasi",
@@ -1189,7 +1285,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "maheshpur-varanasi",
@@ -1199,7 +1296,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "mahmoorganj-varanasi",
@@ -1209,7 +1307,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "murdaha-bazar-varanasi",
@@ -1219,7 +1318,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "nagar-mahapalika-hospital-varanasi",
@@ -1229,7 +1329,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "naya-ghat-varanasi",
@@ -1239,7 +1340,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "newada-varanasi",
@@ -1249,7 +1351,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "om-nagar-colony-varanasi",
@@ -1259,7 +1362,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "paharia-varanasi",
@@ -1269,7 +1373,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "pandeypur-varanasi",
@@ -1279,7 +1384,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "phulpur-varanasi",
@@ -1289,7 +1395,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "piyari-varanasi",
@@ -1299,7 +1406,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "rajpur-varanasi",
@@ -1309,7 +1417,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "ramaipatti-varanasi",
@@ -1319,7 +1428,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "ramapura-luxa-varanasi",
@@ -1329,7 +1439,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "shivala-varanasi",
@@ -1339,7 +1450,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "shivraj-nagar-varanasi",
@@ -1349,7 +1461,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "shri-kashi-vishwanath-temple-varanasi",
@@ -1359,7 +1472,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "sidhgiribagh-varanasi",
@@ -1369,7 +1483,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "sigra-varanasi",
@@ -1379,7 +1494,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "sikraul-varanasi",
@@ -1389,7 +1505,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "singhpur-varanasi",
@@ -1399,7 +1516,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "sunderpur-varanasi",
@@ -1409,7 +1527,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "susuwahi-road-varanasi",
@@ -1419,7 +1538,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "tapovan-ashram-varanasi",
@@ -1429,7 +1549,8 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   },
   {
     "slug": "vidyapeeth-road-varanasi",
@@ -1439,6 +1560,7 @@
     "state": "Uttar Pradesh",
     "pincode": "221001",
     "discom": "PuVVNL",
-    "subsidy": "108000"
+    "subsidy": "108000",
+    "key_areas": "Bartharakalan, Bengalitola, Bunker Market, Chaukhamba, Chetganj, Daranagar Varanasi, Dasaswmedh, Gaighat"
   }
 ]

@@ -45,6 +45,7 @@ export default function Home() {
       description: video.description,
       thumbnailUrl: video.poster,
       uploadDate: video.uploadDate,
+      duration: video.duration,
       contentUrl: video.src,
     })
   );

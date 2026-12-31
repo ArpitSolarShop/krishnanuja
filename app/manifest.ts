@@ -2,18 +2,19 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Krishnanuja Renewables",
+    name: "Krishnanuja Renewables — Solar EPC",
     short_name: "Krishnanuja",
     description:
-      "Premium Solar EPC Services & Rooftop Solar Installation in India with PM Surya Ghar Yojana Subsidies.",
+      "UPNEDA-empaneled Solar EPC & Rooftop Solar Installer in Varanasi & Eastern UP. PM Surya Ghar + UP State subsidies up to ₹1,08,000.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",
-    theme_color: "#059669",
+    theme_color: "#0071e3",
+    lang: "en-IN",
     icons: [
       {
         src: "/icon.png",
-        sizes: "any",
+        sizes: "512x512",
         type: "image/png",
       },
       {

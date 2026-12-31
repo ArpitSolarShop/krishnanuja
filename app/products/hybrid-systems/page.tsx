@@ -7,6 +7,8 @@ import MarketingLayout from "@/components/layout/MarketingLayout";
 import { createMetadata } from "@/lib/seo/metadata";
 import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 import JsonLd from "@/components/seo/JsonLd";
+import FAQSection from "@/components/FAQSection";
+import { hybridFaqs } from "@/data/faqs";
 import { generateProductSchema } from "@/lib/seo/schema";
 
 export const metadata: Metadata = createMetadata({
@@ -147,6 +149,12 @@ export default function HybridSolarPage() {
             </div>
           </div>
         </section>
+
+        <FAQSection
+          items={hybridFaqs}
+          heading="Hybrid Solar FAQs"
+          subheading="Battery backup pricing, outage protection, and LiFePO4 storage in UP."
+        />
       </main>
     </MarketingLayout>
   );

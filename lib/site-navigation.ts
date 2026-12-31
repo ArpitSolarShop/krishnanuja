@@ -11,6 +11,7 @@ export const primaryNavigation: SiteLink[] = [
   { href: "/solar-installation", label: "Locations" },
   { href: "/build-your-system", label: "System Builder" },
   { href: "/blog", label: "Blog" },
+  { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -18,17 +19,22 @@ export const footerNavigation = {
   Solutions: [
     { href: "/products", label: "All Products" },
     { href: "/products/tata-solar", label: "Tata Power Solar" },
-    { href: "/products/hybrid-systems", label: "Hybrid Systems" },
+    { href: "/products/waaree-solar", label: "Waaree Energies" },
     { href: "/products/reliance-new-energy", label: "Reliance New Energy" },
+    { href: "/products/hybrid-systems", label: "Hybrid Systems" },
+    { href: "/products/shakti-solar", label: "Shakti Solar Pumps" },
+    { href: "/products/solar-atta-chakki", label: "Solar Atta Chakki" },
   ],
   Explore: [
-    { href: "/solar-installation", label: "Service Locations" },
+    { href: "/pm-surya-ghar-subsidy-uttar-pradesh", label: "UP Subsidy Guide (₹1,08,000)" },
+    { href: "/solar-installation", label: "143 UP Locations" },
     { href: "/build-your-system", label: "System Builder" },
-    { href: "/#get-quote", label: "Get a Quote" },
     { href: "/blog", label: "Solar Insights" },
+    { href: "/about", label: "About & Directors" },
   ],
   Support: [
     { href: "/contact", label: "Contact Us" },
+    { href: "/#get-quote", label: "Get a Quote" },
     { href: "/#faq", label: "FAQs" },
     { href: "/privacy-policy", label: "Privacy Policy" },
     { href: "/terms-and-conditions", label: "Terms & Conditions" },
@@ -37,10 +43,15 @@ export const footerNavigation = {
 
 export const publicStaticRoutes = [
   "/",
+  "/about",
+  "/pm-surya-ghar-subsidy-uttar-pradesh",
   "/products",
   "/products/tata-solar",
+  "/products/waaree-solar",
   "/products/hybrid-systems",
   "/products/reliance-new-energy",
+  "/products/shakti-solar",
+  "/products/solar-atta-chakki",
   "/solar-installation",
   "/build-your-system",
   "/blog",
